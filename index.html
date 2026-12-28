@@ -1,0 +1,1457 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="description" content="Zine Studio by 0xAperture: design, print and share your photographic zines in your browser."><meta name="viewport" content="width=device-width,initial-scale=1"><title>0xAperture | Zine Studio v2.20.3</title><link rel="icon" type="image/png" href="data:image/png;base64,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"><style>
+*{box-sizing:border-box}body{margin:0;background:#e9e7e2;color:#252522;font:14px system-ui}header{background:#222;color:white;padding:18px 24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}header strong{font: bold 24px Georgia}button,select,input,textarea{font:inherit}button{cursor:pointer;border:1px solid #bbb;background:white;padding:9px 12px;border-radius:5px}button:hover{background:#e3dfd6}main{display:grid;grid-template-columns:300px 1fr;min-height:90vh}aside{background:#faf9f6;padding:20px;overflow:auto}label{display:block;font-size:12px;font-weight:bold;margin:12px 0 5px}input:not([type=file]),select,textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;background:white}textarea{min-height:90px}#pages button{width:100%;text-align:left;margin:3px 0}#pages .active{background:#ded8c8}#workspace{padding:24px;overflow:auto}#preview{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start}.page{width:var(--w);height:var(--h);background:var(--paper);color:var(--ink);padding:7%;padding:var(--pad);position:relative;overflow:hidden;box-shadow:0 3px 14px #0002;display:flex;flex-direction:column;gap:10px;flex-shrink:0}.page h1{font: bold 32px Georgia;margin:0;overflow-wrap:anywhere}.page p{white-space:pre-wrap;margin:0;overflow-wrap:anywhere;font:15px Georgia;line-height:1.45}.page img{width:100%;min-height:0;object-fit:contain;flex:1}.page .num{position:absolute;bottom:8px;right:12px;font-size:10px}.page.full{padding:0}.page.full img{height:100%;object-fit:cover}.page.full h1,.page.full p{position:absolute;left:8%;right:8%;color:white;text-shadow:0 1px 5px black}.page.full h1{top:8%}.page.full p{bottom:8%}.page.cover{justify-content:center;text-align:center}.page.cover img{flex:0 1 65%}.page.text{justify-content:center}.page.grid .photos{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1;min-height:0}.page.grid img{height:100%;width:100%;object-fit:cover}.photos{min-height:0}.page.photo .photos,.page.cover .photos,.page.full .photos{display:flex;flex:1;min-height:0}.muted{color:#777;font-size:12px}.toolbar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.page.selected{outline:2px solid #9b7845}@media(max-width:760px){main{display:block}#workspace{padding:10px}}@media print{header,aside,#controls{display:none!important}body,main,#workspace,#preview{display:block;margin:0;padding:0;background:white}.page{box-shadow:none;outline:none!important;break-after:page;margin:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.page:last-child{break-after:auto}.sheet{break-after:page;display:flex!important;gap:0!important}.sheet:last-child{break-after:auto}.sheet .page{break-after:auto}}.sheet{display:flex;gap:0;box-shadow:0 3px 14px #0002}.sheet .page{box-shadow:none}.thumb{width:45px;height:45px;object-fit:cover}#images>div{display:flex;align-items:center;gap:8px;margin:5px 0}
+.sheet.small{display:grid;grid-template-columns:repeat(2,var(--w));grid-template-rows:repeat(2,var(--h))}.sheet.mini{display:grid;grid-template-columns:repeat(4,var(--w));grid-template-rows:repeat(2,var(--h))}.sheet.mini .page:nth-child(-n+4){transform:rotate(180deg)}.page.compact h1{font-size:var(--heading)}.page.compact p{font-size:var(--body)}.page.compact{gap:5px}.page.compact .num{font-size:8px}@media print{.sheet.small,.sheet.mini{display:grid!important}.sheet{break-inside:avoid}}.page .custom-text{position:absolute;z-index:3;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.15;transform-origin:center;pointer-events:none}.text-controls{display:grid;grid-template-columns:1fr 1fr;gap:6px}.text-controls label{margin-top:4px}.qr-layer{position:absolute;z-index:5;transform:translate(-50%,-50%);text-align:center;color:var(--ink);line-height:1.2}.qr-layer svg{display:block;width:100%;height:auto;background:white}.qr-layer .qr-caption{font:normal calc(9 * var(--text-unit)) Arial,sans-serif;margin-top:4px;overflow-wrap:anywhere} .page .photo-frame{position:absolute;overflow:hidden;z-index:1}.page .photo-frame img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}.page h1,.page p,.page .num{z-index:2;position:relative}.page .num{position:absolute}.page.full h1,.page.full p{position:absolute}.page .photos.two-photos{display:flex;flex-direction:column;flex:1;min-height:0}.page .photos.two-photos img{flex:1;min-height:0;max-height:50%;object-fit:contain}#images>section{border:1px solid #ddd;padding:8px;margin:8px 0}#images .photo-row{display:flex;align-items:center;gap:8px}#images input[type=range]{padding:0}  .page.editable .photo-frame,.page.editable .custom-text,.page.editable .movable-copy,.page.editable .auto-photo{pointer-events:auto;cursor:move;touch-action:none}.page.editable .photo-frame:hover,.page.editable .custom-text:hover,.page.editable .movable-copy:hover{outline:1px dashed #1688dd}.resize-grip{position:absolute;right:0;bottom:0;width:15px;height:15px;background:#1688dd;border:2px solid white;cursor:nwse-resize;touch-action:none}.page .movable-copy{position:absolute;margin:0;right:auto!important;bottom:auto!important}.page.editable .photo-frame:focus-within{outline:1px solid #1688dd}@media print{.resize-grip{display:none!important}.page *{outline:none!important}} 
+.sheet{position:relative}.guide-overlay{position:absolute;inset:0;width:100%;height:100%;z-index:20;pointer-events:none;overflow:visible}.guide-safe{border:1px dotted #17834c;position:absolute;z-index:15;pointer-events:none}.guide-print{position:absolute;z-index:16;border:1px dashed #888;pointer-events:none}.sheet .page{min-width:0}.guide-controls input[type=checkbox]{width:auto;padding:0}.guide-controls label{font-weight:normal}.guide-controls{background:#f5f3ed;padding:10px;border-radius:5px}.guide-overlay line{vector-effect:non-scaling-stroke}@media print{.guide-safe,.guide-print,.guide-overlay.preview-only{display:none!important}.sheet{box-shadow:none}.guide-overlay{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media screen{main{grid-template-columns:300px minmax(0,1fr)}#workspace{min-width:0;overflow-x:auto}#preview{justify-content:flex-start;min-width:max-content;flex-direction:column;align-items:flex-start}.sheet{flex:none;width:max-content}.page{flex:none}#pages{max-height:280px;overflow-y:auto}}@media print{#workspace{overflow:visible!important}#preview{min-width:0}.sheet{flex:none}}
+@media screen{body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}main{flex:1;min-height:0;grid-template-columns:340px minmax(0,1fr)}aside{padding:12px;min-height:0}#workspace{display:flex;flex-direction:column;padding:12px;min-height:0;overflow:hidden}#controls{flex:none}#preview{flex:1;min-height:0;min-width:0;overflow:auto;align-items:center;justify-content:flex-start;padding:8px}#pages{display:flex;flex-wrap:wrap;gap:4px;max-height:85px}#pages button{width:auto;padding:5px 8px;margin:0}textarea{min-height:50px}label{margin-top:7px}header{padding:8px 14px}.toolbar{margin:5px 0}#controls p{margin:4px 0}#mode[hidden],[hidden]{display:none!important}}@media screen and (max-width:760px){body{height:auto;overflow:auto}main{display:block}#workspace{overflow:auto}#preview{min-height:350px}} .spread-frame{position:absolute;inset:0;overflow:hidden;z-index:1;pointer-events:none}.page .spread-frame img{max-width:none;max-height:none;min-height:0}.page .photo-frame img{max-width:none;max-height:none}  .page .cover-copy{position:absolute;z-index:4;transform-origin:center;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.15}.page .cover-copy h1,.page .cover-copy p{position:static!important;inset:auto!important;margin:0!important;color:inherit;text-shadow:none;font-family:inherit;text-align:inherit;line-height:1.2}.page .cover-copy p{font-weight:normal;margin-top:.35em!important}.page .cover-imprint{position:absolute;z-index:3;text-align:center;overflow-wrap:anywhere;font-size:calc(9 * var(--text-unit));line-height:1.2}.page .cover-copy h1{font-size:inherit}.page .cover-copy p{font-size:.52em}.page .custom-text{transform-origin:center}@media print{body.mini-print,body.mini-print main,body.mini-print #workspace,body.mini-print #preview{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;overflow:visible!important;gap:0!important}body.mini-print .sheet.mini{display:grid!important;width:11in!important;height:8.5in!important;grid-template-columns:repeat(4,2.75in)!important;grid-template-rows:repeat(2,4.25in)!important;gap:0!important;margin:0!important;padding:0!important;box-shadow:none!important;zoom:.997;break-before:auto!important;break-after:auto!important;overflow:hidden!important}body.mini-print .sheet.mini>.page{width:2.75in!important;height:4.25in!important;min-height:0!important;max-height:4.25in!important;margin:0!important;break-after:auto!important;break-inside:avoid!important}body.mini-print .guide-overlay{overflow:hidden!important}}#studioHelp{width:min(560px,92vw);max-height:85vh;overflow:auto;border:1px solid #bbb;border-radius:12px;padding:22px;background:#faf9f6;color:#252522}#studioHelp::backdrop{background:#0008}#studioHelp h2{margin-top:0}#studioHelp h3{margin:16px 0 4px}#studioHelp p{line-height:1.5;margin:6px 0}#studioHelp .helpClose{float:right} @media print{#studioHelp,#helpDesktop{display:none!important}}
+
+#pages .rail-thumb{height:auto!important;flex:none;min-height:0;padding:0;isolation:isolate}#pages .rail-thumb .rail-photo{position:absolute;overflow:hidden;z-index:2}#pages .rail-thumb .spread-frame{z-index:0}#pages .rail-thumb span{z-index:3}.page .spread-frame{z-index:0}.page .photo-frame{z-index:1}
+</style><style id="printstyle"></style><style>@media print{.page .num{display:none!important;visibility:hidden!important}}</style><style id="mobileStyle">
+#mobileNav{display:none}
+@media screen and (max-width:760px){
+body{height:100dvh;overflow:hidden;display:flex;flex-direction:column}header{padding:8px 10px;gap:5px;flex:none}header strong{font-size:19px;width:100%}header>span{display:none}header button{flex:1 1 42%;font-size:13px;min-height:44px;padding:6px}main{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}aside{flex:1;overflow:auto;min-height:0;padding:12px 14px 20px}#workspace{flex:1;min-height:0;overflow:hidden;padding:6px;display:flex;flex-direction:column}body[data-mobile-panel="canvas"] aside{display:none}body[data-mobile-panel="settings"]:not(.preparing-print) #workspace{position:absolute;visibility:hidden;pointer-events:none;width:100%;height:60dvh;left:0;top:0}#mobileNav{display:flex;flex:none;gap:6px;padding:6px 10px max(6px,env(safe-area-inset-bottom));background:#222}#mobileNav button{flex:1;min-height:44px}#mobileNav button[aria-pressed=true]{background:#ded8c8;font-weight:bold}#preview{min-height:0;flex:1;overflow:auto;padding:6px;align-items:center;justify-content:flex-start}#controls{max-height:38%;overflow:auto}#controls .toolbar{gap:4px}#controls button{min-height:40px;padding:5px 8px;font-size:12px}#controls p{font-size:11px}#pages{max-height:150px}#pages button{min-height:44px}aside button,aside summary{min-height:44px}aside summary{padding:12px 0}aside input:not([type=checkbox]),aside select,aside textarea{font-size:16px;min-height:44px;max-width:100%}aside input[type=range]{min-height:36px}aside input[type=checkbox]{width:22px;height:22px;vertical-align:middle}aside label{font-size:13px}aside .text-controls{grid-template-columns:repeat(2,minmax(0,1fr))}aside .text-controls>*{min-width:0}#images .photo-row{flex-wrap:wrap}.resize-grip{width:28px;height:28px}.page img{-webkit-user-drag:none;user-select:none}#pageCount{align-self:center}#sheetNav button{min-height:40px}
+}
+@media print{#mobileNav{display:none!important}}
+
+.file-picker{position:relative;display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid #aaa;border-radius:6px;background:white;cursor:pointer;margin:8px 0;overflow:hidden}.file-picker input#upload{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2;margin:0;padding:0}.file-picker:focus-within{outline:2px solid #9b7845}#uploadStatus{white-space:pre-wrap;overflow-wrap:anywhere}
+@media screen and (max-width:900px), screen and (pointer:coarse) and (max-width:1100px){body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}header{flex:none;padding:8px 10px;gap:5px}header strong{width:100%;font-size:19px}header>span{display:none}header button{flex:1 1 42%;min-height:44px;font-size:13px}main{display:flex!important;flex-direction:column;flex:1;min-height:0!important;overflow:hidden;position:relative}body[data-mobile-panel="canvas"] main>aside{display:none!important}body[data-mobile-panel="settings"]:not(.preparing-print) main>#workspace{display:none!important}main>aside{flex:1;min-height:0;overflow:auto;position:relative;padding:12px;overscroll-behavior:contain}main>#workspace{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:6px}#mobileNav{display:flex!important;flex:none;gap:6px;padding:6px 10px max(6px,env(safe-area-inset-bottom));background:#222}#mobileNav button{flex:1;min-height:44px}#mobileNav button[aria-pressed=true]{background:#ded8c8;font-weight:bold}#preview{flex:1;min-height:0;overflow:auto}aside input:not([type=checkbox]),aside select,aside textarea{font-size:16px}aside button{min-height:44px}}
+</style><style id="redesign">
+@media screen {
+header{background:#111;color:#fff;padding:9px 14px;gap:8px;border-bottom:1px solid #333}header strong{font:700 19px system-ui;letter-spacing:-.6px}header>span{font-size:11px;color:#aaa;margin-right:auto}header button{background:#202020;color:#eee;border-color:#555;border-radius:3px;font-size:12px;padding:7px 10px}header button:nth-last-child(2){background:#284b75;border-color:#42658d}button:disabled{opacity:.4;cursor:not-allowed}main{display:grid;grid-template-columns:132px minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(180px,29vh);gap:0;min-height:0}#pageRail{grid-column:1;grid-row:1/3;background:#e7e7e4;border-right:1px solid #aaa;overflow:auto;padding:8px} .rail-title,.panel-title{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#555;padding:6px 0}#pages{display:flex;flex-direction:column;flex-wrap:nowrap;gap:7px;max-height:none;overflow:visible}#pages button{display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;padding:5px;border:1px solid #ccc;background:#fff;border-radius:2px;font-size:10px;text-align:center}#pages button.active{border:2px solid #222;box-shadow:0 0 0 1px #fff inset} .rail-thumb{display:flex;width:100%;aspect-ratio:1/1.42;overflow:hidden;align-items:center;justify-content:center;position:relative;background:#eee;color:#222;font: bold 10px Georgia;white-space:pre-wrap;overflow-wrap:anywhere;text-align:center;padding:4px}.rail-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.rail-thumb span{position:relative;z-index:1;max-width:100%;background:#ffffffc9;color:#222}#workspace{grid-column:2;grid-row:1;background:#3e3e42;padding:0;min-height:0;display:flex;flex-direction:column}#controls{background:#242426;color:#eee;padding:5px 10px;max-height:35%;overflow:auto}#controls button{font-size:11px;padding:5px 8px;background:#38383b;color:#eee;border-color:#666;border-radius:2px}#controls .muted{color:#ccc;font-size:10px}#controls .guide-controls{background:#333;color:#eee;padding:4px 8px}#controls .guide-controls input{color:#222}#preview{justify-content:center;align-items:center;padding:12px;overflow:auto;min-height:0}#preview .page{box-shadow:0 5px 20px #0006}#preview .page.selected{outline:none}aside{grid-column:2;grid-row:2;background:#efefed;border-top:1px solid #aaa;padding:8px 14px;overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;gap:4px 12px}aside>*{min-width:0}aside>label{align-self:end;margin:4px 0 0}aside>input,aside>select,aside>textarea{grid-column:auto}aside>.panel-title,aside>hr,aside>#coverCopy,aside>#images,aside>#status,aside>#uploadStatus,aside>.toolbar,aside>details{grid-column:1/-1}aside>details{border-top:1px solid #ccc;padding:5px 0}aside summary{cursor:pointer;font-size:12px;font-weight:600}aside #coverCopy{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px}aside #coverCopy>details{grid-column:1/-1}aside #coverCopy>label{grid-column:1}aside #coverCopy>input,aside #coverCopy>textarea{grid-column:2}aside .file-picker{grid-column:1/-1;justify-content:flex-start;padding:6px;background:white;min-height:40px}aside .file-picker input#upload{position:static;opacity:1;width:100%;height:auto;min-height:0}aside .text-controls{grid-template-columns:repeat(4,minmax(0,1fr))}aside .text-controls>*{min-width:0}aside button{border-radius:2px;font-size:12px;padding:5px 8px}aside input:not([type=file]),aside select,aside textarea{padding:5px;border-radius:2px;font-size:13px}aside input[type=checkbox]{width:auto}aside textarea{min-height:45px}#mobileNav{display:none!important}
+}
+@media screen and (max-width:900px),screen and (pointer:coarse) and (max-width:1100px){header strong{width:100%;font-size:17px}header button{min-height:38px;flex:1 1 40%}main{display:flex!important;flex-direction:column}#pageRail{flex:none;max-height:92px;overflow-x:auto;overflow-y:hidden;padding:4px 6px;border-right:0}#pageRail .rail-title{display:none}#pages{flex-direction:row;gap:5px;width:max-content}#pages button{width:54px;min-height:0;font-size:9px;padding:3px;gap:2px} .rail-thumb{height:51px;aspect-ratio:auto}#workspace{flex:1}#preview{justify-content:center}aside{display:block;padding:12px}aside #coverCopy{display:block}aside .text-controls{grid-template-columns:repeat(2,minmax(0,1fr))}aside input:not([type=file]),aside select,aside textarea{font-size:16px;min-height:42px}aside input[type=checkbox]{min-height:0}aside button{min-height:44px}#mobileNav{display:flex!important}body[data-mobile-panel="settings"] #pageRail{display:none}body[data-mobile-panel="canvas"] aside{display:none!important}body[data-mobile-panel="settings"]:not(.preparing-print) #workspace{display:none!important}}
+@media print{#pageRail{display:none!important}}
+@media screen{.publication-fields{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.publication-fields label{margin:0}.publication-fields input,.publication-fields select{display:block;margin-top:3px}}@media screen and (max-width:900px){.publication-fields{grid-template-columns:1fr 1fr}}</style><style>
+.mobile-actions,.mobile-reset,.mobile-more{display:none}
+@media screen and (max-width:900px),screen and (pointer:coarse) and (max-width:1100px){
+body{height:auto!important;min-height:100dvh;overflow:auto!important;display:block!important;background:#e7e7e4}header{position:sticky;top:0;z-index:30;display:flex;flex-wrap:nowrap;padding:8px;gap:6px;min-height:54px}header strong{width:auto;flex:1;font-size:15px;line-height:1.1}header>button{display:none}header>span{display:none}.mobile-actions{display:flex;gap:5px;align-items:center}.mobile-actions button,.mobile-actions label{margin:0;min-height:44px;min-width:44px;padding:8px;display:flex;align-items:center;justify-content:center;background:#242424;color:white;border:1px solid #555;border-radius:4px;font-size:12px;position:relative}.mobile-actions .primary{background:#284b75}.mobile-actions input{position:absolute;inset:0;opacity:0;width:100%;height:100%}main{display:flex!important;flex-direction:column;overflow:visible!important;min-height:0!important}body[data-mobile-panel] main>#workspace{order:0;display:flex!important;position:static!important;visibility:visible!important;pointer-events:auto!important;width:100%;height:auto;flex:none;overflow:visible;padding:0}#preview{order:0;flex:none;height:clamp(300px,59dvh,680px);min-height:0;padding:14px;overflow:auto;justify-content:center;align-items:center}#controls{order:1;max-height:none;overflow:visible;padding:4px 8px}#controls>.toolbar>button{display:none}#controls>.toolbar>span{font-size:11px}#controls .guide-controls{display:none}body.mobile-guides #controls .guide-controls{display:block}#controls>p{display:none}#pageRail{order:1;display:block!important;max-height:none;padding:8px;overflow-x:auto;background:#e7e7e4}#pages{gap:7px;flex-direction:row;width:max-content}#pages button{width:76px;min-height:94px;padding:5px;font-size:9px;gap:4px;border-radius:4px} .rail-thumb{height:68px}#pages button.active{border-color:#284b75;box-shadow:2px 3px 0 #222}body[data-mobile-panel] main>aside{order:2;display:block!important;overflow:visible;flex:none;padding:12px;background:#e7e7e4}#mobileNav{display:none!important}.mobile-reset{display:block;width:100%;min-height:44px;margin-bottom:12px;border:2px solid #222;background:white;box-shadow:2px 3px #284b75;letter-spacing:1px}.publication-fields{grid-template-columns:1fr 1fr}aside .toolbar{gap:6px}aside button{min-height:44px;padding:9px 12px}aside input:not([type=file]),aside select,aside textarea{font-size:16px;min-height:44px}aside details{padding:8px 0}aside summary{min-height:44px;display:list-item;padding:12px 0}aside .file-picker{min-height:48px}aside #coverCopy{display:block}aside .text-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.resize-grip{width:26px;height:26px}.mobile-more{display:none}.mobile-more.open{display:flex;flex-wrap:wrap;gap:6px;background:#222;padding:8px;position:sticky;top:54px;z-index:29}.mobile-more button{min-height:44px} }
+@media print{.mobile-actions,.mobile-reset,.mobile-more{display:none!important}}
+@media screen and (min-width:1101px){.mobile-more{display:none!important}}
+
+/* v2.13: fixed mobile canvas, independently scrolling options. Screen only. */
+@media screen and (max-width:900px), screen and (pointer:coarse) and (max-width:1100px){
+ body{height:100vh!important;height:100dvh!important;min-height:0!important;overflow:hidden!important;display:flex!important;flex-direction:column}
+ header{position:relative;flex:0 0 auto;top:auto}
+ .mobile-more.open{position:absolute;top:54px;left:0;right:0;z-index:31}
+ main{flex:1 1 0;min-height:0!important;overflow:hidden!important;width:100%}
+ body[data-mobile-panel] main>#workspace{flex:0 0 auto;min-height:0;overflow:hidden;max-height:58dvh}
+ #preview{height:clamp(110px,43dvh,520px);flex:0 0 auto;min-height:0;padding:14px;overflow:auto}
+ #controls{flex:0 0 auto;max-height:12dvh;overflow:auto}
+ #pageRail{flex:0 0 auto;max-height:104px;overflow-x:auto;overflow-y:hidden}
+ #pages button{min-height:72px;width:64px}.rail-thumb{height:48px}
+ body[data-mobile-panel] main>aside{flex:1 1 0;min-height:0;overflow-y:auto!important;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;padding-bottom:max(24px,env(safe-area-inset-bottom));}
+}
+@media screen and (max-height:500px) and (max-width:1100px){
+ #preview{height:clamp(70px,32dvh,180px)} #pageRail{max-height:72px;padding:2px 6px} #pages button{min-height:54px}.rail-thumb{height:30px}
+}
+.photo-appearance{margin:8px 0;padding:8px;border:1px solid #bbb;border-radius:5px}.photo-appearance input[type=range]{width:100%;min-height:36px}.photo-appearance summary{font-weight:bold;cursor:pointer}.photo-appearance label{margin-top:6px}</style><style>
+#compactDock,#compactGear{display:none}.compact-panel{display:contents}
+@media screen{
+body[data-mobile-panel] main>aside{display:flex!important;flex-direction:column;padding:0!important;overflow:hidden!important;background:#f5f5f3}
+#compactDock{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));flex:none;gap:2px;padding:4px;background:#e7e7e4;border-bottom:1px solid #bbb}
+#compactDock button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:44px;padding:3px;font-size:10px;border:0;background:transparent;color:#444}#compactDock button[aria-pressed=true]{background:#d5e1ef;color:#21466c;font-weight:bold}#compactDock svg,#compactGear svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#compactGear{display:flex;align-items:center;justify-content:center;flex:none;min-width:36px!important;padding:5px!important} .compact-panel{display:none;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:8px 10px max(12px,env(safe-area-inset-bottom))}.compact-panel.active{display:block}.compact-panel .panel-title{display:none}.compact-panel label{margin:4px 0;font-size:11px}.compact-panel .toolbar{display:flex;gap:4px;flex-wrap:wrap}.compact-panel button{min-height:40px;padding:5px 8px}.compact-panel .text-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}.compact-panel input:not([type=file]),.compact-panel select{min-height:38px;padding:4px}.compact-panel textarea{min-height:52px}.compact-panel summary{min-height:38px;padding:8px 0}.compact-panel .photo-appearance{padding:5px;margin:4px 0}.compact-panel .photo-appearance label:has(input[type=range]){display:grid;grid-template-columns:1fr auto;align-items:center}.compact-panel .photo-appearance input[type=range]{grid-column:1/-1;min-height:28px;margin:0}.compact-panel #images>section{padding:5px;margin:5px 0}.compact-panel #images .photo-row{flex-wrap:nowrap}.compact-panel .photo-row .thumb{width:34px;height:34px}.compact-panel .photo-row button{margin-left:auto}.compact-panel .compact-placement{border-top:1px solid #ccc;margin-top:4px}.compact-panel .compact-placement>button{margin:2px}.compact-panel .guide-controls{display:block!important}.compact-panel .guide-controls .toolbar{display:grid;grid-template-columns:1fr 1fr}.compact-panel .mobile-reset{box-shadow:none;margin:8px 0}.compact-panel .publication-fields{display:grid;grid-template-columns:1fr 1fr}.compact-panel .publication-fields label{min-width:0}#preview{height:clamp(85px,38dvh,460px)}#pageRail{padding:4px 6px}#pages button{min-height:56px}.rail-thumb{height:36px}#controls{padding:2px 6px}#controls .toolbar{margin:0}
+}
+@media screen and (max-height:500px) and (max-width:1100px){#preview{height:clamp(65px,25dvh,130px)}}
+@media print{#compactDock,#compactGear{display:none!important}}
+@media screen{#preview.sheet-preview{min-width:0;max-width:100%;justify-content:center;align-items:center;flex-wrap:nowrap}#preview.sheet-preview .sheet{width:max-content;max-width:none;flex:none}#preview.sheet-preview .page{flex:none}#saveFallback{max-width:min(90vw,420px);border:1px solid #888;border-radius:8px;padding:16px}#saveFallback a,#saveFallback button{display:block;margin:12px 0;min-height:40px}}
+
+@media screen{#preview.sheet-preview{width:100%;min-width:0!important;min-height:0!important;justify-content:flex-start;align-items:flex-start;flex-direction:column;padding:12px}#preview.sheet-preview>.sheet{margin:auto;flex:none;width:calc(var(--w)*2);height:var(--h)}#preview.sheet-preview>.sheet.small{height:calc(var(--h)*2)}#preview.sheet-preview>.sheet.mini{width:calc(var(--w)*4);height:calc(var(--h)*2)}#preview.sheet-preview.zoomed-sheet>.sheet{margin:0}#previewZoom button{min-height:32px;padding:4px 10px}}
+@media screen and (max-width:900px),screen and (pointer:coarse) and (max-width:1100px){body.viewing-sheets main>#workspace{flex:1 1 0!important;max-height:none!important;min-height:0!important;overflow:hidden!important}body.viewing-sheets #preview{flex:1 1 0!important;height:auto!important;min-height:0!important}body.viewing-sheets #controls{max-height:none!important;flex:none}body.viewing-sheets #pageRail,body.viewing-sheets main>aside{display:none!important}#qrOptions>summary{display:none}#previewZoom,#sheetNav{display:inline-flex;gap:4px;flex-wrap:wrap}}
+</style><style>@media screen and (min-width:901px){#compactDock button{font-size:12px} .compact-panel{padding:10px 16px} #compactDock{grid-template-columns:repeat(7,minmax(0,1fr))} } @media screen and (max-width:900px){#compactDock button{font-size:9px} #compactGear{display:none!important} .mobile-actions{gap:3px} .mobile-actions button,.mobile-actions label{min-width:36px;padding:5px} } @media print{#compactDock,.compact-panel{display:none!important}}</style><style>.quick-photo-placement{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.quick-photo-placement button{flex:1;min-width:65px;min-height:36px}</style><style id="workspace20">@media screen{header{padding:5px 10px;gap:5px}header>span{display:none}header strong{margin-right:auto;font-size:16px}#compactDock{gap:1px;padding:2px}#compactDock button{min-height:40px}#controls>.toolbar{display:flex;align-items:center;gap:4px;flex-wrap:wrap}#controls>.toolbar>button{padding:4px 7px;min-height:30px}#controls>p{display:none}#controls #pageCount{font-size:11px}#railToggle{padding:2px 6px;float:right;min-height:24px}body.rail-collapsed #pages{display:none}body.tools-collapsed .compact-panel{display:none!important}body.tools-collapsed #compactDock button[aria-pressed=true]{background:transparent}#returnEditor{display:none}body.viewing-sheets #returnEditor{display:inline-block!important}body.viewing-sheets #showSheets{display:none!important} .compact-panel[data-tool=Publish] .guide-controls>.toolbar:first-of-type{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (min-width:901px) and (pointer:fine),screen and (min-width:1101px){main{grid-template-columns:100px minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(180px,29vh)}#pageRail{grid-column:1;grid-row:1/3;padding:5px}#workspace{grid-column:2;grid-row:1}body[data-mobile-panel] main>aside{grid-column:2;grid-row:2;min-width:0}#preview{height:auto;flex:1}#compactDock{grid-template-columns:repeat(7,minmax(0,1fr))}body.rail-collapsed main{grid-template-columns:34px minmax(0,1fr)}body.rail-collapsed .rail-title{font-size:0}body.tools-collapsed main{grid-template-rows:minmax(0,1fr) auto}body.tools-collapsed main>aside{min-height:0}body.tools-collapsed #compactDock{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media screen and (max-width:900px),screen and (pointer:coarse) and (max-width:1100px){header strong{width:auto;flex:1 1 auto;font-size:14px}header .mobile-actions{width:auto;flex:0 1 auto;gap:3px}header .mobile-actions button,header .mobile-actions label{min-height:34px;padding:4px 6px;flex:none}header .mobile-actions label{display:none}#pageRail{max-height:70px;padding:3px 5px}#pages button{min-height:0;width:49px;padding:2px}#pages .rail-thumb{height:auto!important;width:100%;flex:none}#pageRail .rail-title{display:none}#controls>.toolbar>#showSheets{display:inline-block}#controls>.toolbar>#returnEditor{display:none}body.viewing-sheets #controls>.toolbar>#returnEditor{display:inline-block!important}body[data-mobile-panel] main>#workspace{max-height:56dvh}#preview{height:clamp(90px,40dvh,520px)}body.tools-collapsed main>aside{flex:0 0 auto!important}body.tools-collapsed main>#workspace{flex:1 1 0!important;max-height:none!important}body.tools-collapsed #preview{flex:1;height:auto;min-height:0}body.viewing-sheets #preview{height:auto!important}}
+@media print{#railToggle{display:none!important}}</style></head><body data-mobile-panel="canvas"><header><strong>0xAperture | Zine Studio v2.20.3</strong><span>Independent photography publishing</span><button onclick="saveProject()">Save project</button><button onclick="document.querySelector('#load').click()">Open project</button><input hidden type=file id=load accept=.json><button id="helpDesktop" type="button" onclick="document.getElementById('studioHelp').showModal()">Help</button><div class="mobile-actions"><button type="button" aria-label="Help" title="Help" onclick="document.getElementById('studioHelp').showModal()">?</button><label aria-label="Import photographs">＋ Photo<input id="mobileUpload" type="file" accept="image/*,.heic,.heif" multiple></label><button onclick="saveProject()">Save</button><button aria-label="More actions" onclick="$('mobileMore').classList.toggle('open')">⋯</button></div></header><div id="mobileMore" class="mobile-more" style="" ><button type="button" onclick="this.parentElement.classList.remove('open');document.getElementById('studioHelp').showModal()">Help / Quick start</button><button onclick="saveProject()">Save project</button><button onclick="$('load').click()">Open project</button></div><dialog id="studioHelp" aria-labelledby="helpTitle"><form method="dialog"><button class="helpClose" aria-label="Close help">Close</button></form><h2 id="helpTitle">Zine Studio · Quick start</h2><h3>Open in a full browser</h3><p>Open the hosted application in a full browser such as Chrome, Edge or Samsung Internet. If using the standalone HTML offline, download it first and open it in a full browser. Do not edit in OneDrive, attachment or file-manager preview: saving and printing may fail there.</p><p>OneDrive can store the HTML and project files. Download a local copy to work, then move or sync saved files back to OneDrive.</p><h3>Create and save</h3><p>Choose a page size, select a page, import photos and adjust placement. Save project downloads an editable JSON file; keep it with your zine. Open project restores that JSON. On desktop and mobile, use the editing dock and the more-actions menu.</p><h3>Switching formats</h3><p>Mini-zines use eight pages. When returning to another format, the previous active page count is restored (four for older mini-zine projects without a recorded count). Extra interior pages are retained in the project and restored when space is available in Mini-zine. The back cover stays active. Other formats allow manual page additions and deletions.</p><h3>QR codes</h3><p>Enter a domain or complete HTTP/HTTPS address. Bare domains default to HTTPS. Scan a printed proof before sharing; a valid address does not guarantee a safe destination.</p><h3>Print and export</h3><p>Use Preview and Print / PDF. For mini-zines, use US Letter, actual size (100%), and disable browser headers and footers. Check orientation and guides in the preview before printing. Export digital zine creates a separate HTML publication.</p><h3>Troubleshooting</h3><p>If saving fails, use a full browser and check download permissions and the Downloads folder. Keep your previous project file until you have reopened the new one successfully.</p><h3>About this release</h3><p><a href="docs/Folding_Guide.pdf" target="_blank" rel="noopener noreferrer">Illustrated folding guide (PDF)</a> · <a href="legal.html" target="_blank" rel="noopener noreferrer">Copyright, privacy and usage terms</a></p></dialog><main><nav id="pageRail" aria-label="Pages"><div class="rail-title">PAGES <button type="button" id="railToggle" aria-expanded="true" aria-label="Toggle page thumbnails">‹</button></div><div id="pages"></div></nav><aside><button class="mobile-reset" onclick="newProject()">START FROM SCRATCH</button><div class="panel-title">PAGE OPTIONS</div><div class="publication-fields"><label>Publication title<input id=title></label><label>Author / imprint<input id=author></label><label>Page size<select id=size><option value="half">Half letter (5.5 × 8.5 in)</option><option value="quarter">Quarter letter (4.25 × 5.5 in)</option><option value="mini">Mini zine (2.75 × 4.25 in)</option><option value="a5">A5 (148 × 210 mm)</option><option value="letter">US Letter (8.5 × 11 in)</option></select></label><label>Paper style<select id=theme><option value="white">Gallery white</option><option value="cream">Warm paper</option><option value="black">Dark editorial</option></select></label></div><label>Manage pages</label><div class=toolbar><button data-page-action="addPage()" onclick="addPage()">+ Page</button><button data-page-action="move(-1)" onclick="move(-1)">↑</button><button data-page-action="move(1)" onclick="move(1)">↓</button><button data-page-action="duplicate()" onclick="duplicate()">Duplicate</button><button data-page-action="removePage()" onclick="removePage()">Delete</button></div><hr><label>Page layout</label><select id=layout><option value=cover>Cover</option><option value=photo>Photo + caption</option><option value=full>Full bleed photo</option><option value=grid>Photo grid</option><option value=text>Text essay</option></select><div id="coverCopy"><label>Heading</label><input id=heading><details><summary>Heading appearance</summary><div class="text-controls" id="headingControls"></div></details><label>Caption / story</label><textarea id=caption></textarea></div><details><summary>Custom text layers</summary><label>Custom text layers</label><select id="layer"></select><div class="toolbar"><button onclick="addText()">+ Text</button><button onclick="deleteText()">Remove text</button></div><div id="textEditor"><textarea id="layerText" placeholder="Enter text"></textarea><div class="text-controls"><label>Font<select id="font"><option>Georgia</option><option>Arial</option><option>Times New Roman</option><option>Verdana</option><option>Courier New</option><option>Trebuchet MS</option><option>Impact</option><option>Palatino Linotype</option><optgroup label="Edgy / creative"><option>Arial Black</option><option>Bahnschrift</option><option>Franklin Gothic Medium</option><option>Stencil</option><option>Rockwell Extra Bold</option><option>Agency FB</option><option>Broadway</option><option>Showcard Gothic</option><option>Blackadder ITC</option><option>Brush Script MT</option><option>Segoe Print</option><option>Lucida Handwriting</option></optgroup><optgroup label="Editorial / typewriter / grunge"><option>EB Garamond</option><option>Source Serif 4</option><option>Source Serif Pro</option><option>Bely</option><option>Alda</option><option>Job Clarendon</option><option>Special Elite</option><option>Space Mono</option><option>ABC Whyte Mono</option><option>Ribbon-Face Typewriter</option><option>X Typewriter</option><option>Courier Prime</option><option>IM Fell English</option><option>Rubik Dirt</option><option>Rubik Glitch</option><option>Permanent Marker</option><option>Bebas Neue</option><option>Oswald</option><option>Black Ops One</option></optgroup></select></label><label>Size (pt)<input id="fontSize" type="number" min="4" max="144"></label><label>Rotation (°)<input id="rotation" type="number" min="-360" max="360"></label><label>Color<input id="color" type="color"></label><label>X position (%)<input id="x" type="range" min="-100" max="100"></label><label>Y position (%)<input id="y" type="range" min="-100" max="100"></label><label>Width (%)<input id="width" type="range" min="5" max="100"></label><label>Alignment<select id="align"><option>left</option><option>center</option><option>right</option></select></label><label><input id="bold" type="checkbox"> Bold</label><label><input id="italic" type="checkbox"> Italic</label></div></div></details><section id="qrOptions"><label>QR code</label><label>QR code (selected page)</label><div class="toolbar"><button onclick="addQR(true)">Add to back cover</button><button onclick="addQR(false)">Add here</button><button onclick="removeQR()">Remove QR</button></div><div id="qrEditor"><label>Website URL</label><input id="qrUrl" type="text" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://example.com"><small class="muted">A domain such as example.com works; HTTPS is added automatically.</small><label>Optional caption</label><input id="qrCaption"><div class="text-controls"><label>Size (% of page width)<input id="qrSize" type="range" min="20" max="65"></label><label>Horizontal position (%)<input id="qrX" type="range" min="0" max="100"></label><label>Vertical position (%)<input id="qrY" type="range" min="0" max="100"></label></div><div id="qrStatus" class="muted"></div></div></section><label>Add photographs (JPEG, PNG, WebP)</label><div class="file-picker"><input type="file" id="upload" multiple accept="image/*" aria-label="Choose photographs"></div><div id="uploadStatus" role="status" aria-live="polite" class="muted"></div><div id=images></div><div class="toolbar"><button onclick="photoPreset('stack')">Stacked</button><button onclick="photoPreset('side')">Side by side</button><button onclick="photoPreset('feature')">Large + small</button><button onclick="photoPreset('reset')">Reset sizing</button></div><div class=muted id=status></div></aside><section id=workspace><div id=controls><div class=toolbar><select id=mode hidden><option value=reader>Editor</option><option value=booklet>Print</option><option value=export>Export</option></select><button id="showSheets" onclick="$('mode').value='booklet';sheetIndex=0;render()">Print preview</button><button id="returnEditor" onclick="$('mode').value='reader';render()">Edit page</button><span id="previewZoom" hidden><button onclick="changePreviewZoom(0.8)" aria-label="Zoom out">−</button><button onclick="changePreviewZoom(0)">Fit</button><button onclick="changePreviewZoom(1.25)" aria-label="Zoom in">+</button></span><span id="sheetNav" hidden><button onclick="sheetIndex--;render()">Previous sheet</button><button onclick="sheetIndex++;render()">Next sheet</button></span><button onclick="newProject()">New zine</button><button onclick="index=Math.max(0,index-1);$('mode').value='reader';sync();$('preview').scrollTop=0">Previous page</button><button onclick="index=Math.min(p.pages.length-1,index+1);$('mode').value='reader';sync();$('preview').scrollTop=0">Next page</button><span id="pageCount" aria-live="polite"></span></div><details class="guide-controls"><summary>Print &amp; assembly guides</summary><div class="toolbar"><button type="button" id="runPreflight">Print preflight</button><button type="button" id="openPDFExport">Export PDF</button><button type="button" id="openImageExport">Image export</button><button type="button" onclick="exportHTML()">Digital zine (HTML)</button><button type="button" onclick="printZine()">Browser print</button><button type="button" id="openFoldingGuide">Folding guide</button></div><div class="toolbar"><label><input type="checkbox" id="cutGuide" checked> Cut lines</label><label><input type="checkbox" id="foldGuide" checked> Fold lines</label><label><input type="checkbox" id="safeGuide" checked> Safe area</label><label><input type="checkbox" id="printGuide" checked> Printer margin</label><label><input type="checkbox" id="printMarks"> Print cut/fold lines</label></div><div class="text-controls"><label>Safe margin (in)<input id="safeMargin" type="number" min="0" max="0.75" step="0.0625" value="0.25"></label><label>Printer margin (in)<input id="printerMargin" type="number" min="0" max="0.75" step="0.0625" value="0.25"></label></div><p class="muted">Red = cut · Blue = fold · Green = safe area · Gray = printer limit. Text stays inside the safe area; photos can still be placed freely. Marks print only when enabled.</p></details><p class=muted id=hint></p><p class=muted>Editor: drag photos or text directly. Drag the blue photo corner to resize. Use Fill page for edge-to-edge photos.</p></div><div id=preview></div></section></main><nav id="mobileNav" aria-label="Mobile workspace"><button id="mobileCanvas" aria-pressed="true" onclick="mobilePanel('canvas')">Canvas</button><button id="mobileSettings" aria-pressed="false" onclick="mobilePanel('settings')">Edit settings</button></nav><dialog id="pdfExportDialog" style="width:min(500px,92vw);max-height:85dvh;overflow:auto"><h2>Direct PDF export</h2><label>Edition<select id="pdfEdition"><option value="reader">Reader edition — reading order</option><option value="print" selected>Print edition — imposed sides</option></select></label><label>Resolution<select id="pdfDpi"><option>150</option><option selected>300</option><option>600</option></select></label><label>Image quality<select id="pdfQuality"><option value="1">Maximum</option><option value="0.95" selected>High</option><option value="0.85">Balanced</option><option value="0.65">Small file</option></select></label><label><input type="checkbox" id="pdfGuides"> Include enabled cut/fold guides (print edition)</label><p class="muted">Raster PDF: text is not selectable. Print at actual size (100%). Large exports may exceed device memory.</p><div class="toolbar"><button id="startPDFExport">Download PDF</button><button id="closePDFExport">Close</button></div><p id="pdfExportStatus" aria-live="polite"></p></dialog><dialog id="imageExportDialog" style="width:min(500px,92vw);max-height:85dvh;overflow:auto"><h2>High-resolution image export</h2><label>Scope<select id="imageScope"><option value="current">Current page</option><option value="all">All pages (ZIP)</option><option value="sheets">Print-ready sides (ZIP if multiple)</option></select></label><label>Format<select id="imageType"><option value="png">PNG</option><option value="jpeg">JPEG</option></select></label><label>Resolution<select id="imageDpi"><option>150</option><option selected>300</option><option>600</option></select></label><label>JPEG quality (%)<input id="imageQuality" type="number" min="50" max="100" value="95"></label><label><input type="checkbox" id="imageGuides"> Include enabled cut/fold guides on sheets</label><p class="muted">Large exports may exceed device memory. Use Chrome or Edge and verify output before printing.</p><div class="toolbar"><button id="startImageExport">Export images</button><button id="closeImageExport">Close</button></div><p id="imageExportStatus" aria-live="polite"></p></dialog><dialog id="preflightDialog" aria-labelledby="preflightTitle" style="width:min(680px,92vw);max-height:85dvh;overflow:auto"><h2 id="preflightTitle">Print preflight</h2><div class="toolbar"><button type="button" id="refreshPreflight">Run again</button><button type="button" id="closePreflight">Close</button></div><div id="preflightResults" aria-live="polite"></div></dialog><dialog id="foldingGuideDialog" aria-labelledby="foldingGuideTitle" style="width:min(720px,94vw);max-height:90dvh;padding:12px"><h2 id="foldingGuideTitle">Folding &amp; assembly guide</h2><div class="toolbar"><button type="button" id="printFoldingGuide">Print guide only</button><button type="button" id="closeFoldingGuide">Close</button></div><iframe id="foldingGuideFrame" title="Illustrated assembly instructions" style="width:100%;height:65dvh;border:1px solid #aaa;background:white"></iframe></dialog><script>
+const QRLocal=(()=>{const mods={"./QR8bitByte":function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"./QRBitBuffer":function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"./QRErrorCorrectLevel":function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"./QRMaskPattern":function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"./QRMath":function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"./QRMode":function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"./QRPolynomial":function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"./QRRSBlock":function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"./QRUtil":function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"./index":function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}},cache={};function req(k){if(!cache[k]){let m={exports:{}};cache[k]=m;mods[k](m,m.exports,req)}return cache[k].exports}return {Code:req("./index"),level:req("./QRErrorCorrectLevel").M}})();
+
+const $=id=>document.getElementById(id);let index=0,layerIndex=0,sheetIndex=0,printing=false;const blank=()=>({layout:'photo',heading:'',caption:'',images:[]});const fresh=()=>({title:'My first zine',author:'',size:'half',theme:'white',pages:[{...blank(),layout:'cover',heading:'My first zine'},{...blank()},{...blank(),layout:'text',heading:'Field notes'},{...blank(),layout:'text',heading:'0xAperture'}]});let p=fresh();const sizes={half:[5.5,8.5],quarter:[4.25,5.5],mini:[2.75,4.25],a5:[148/25.4,210/25.4],letter:[8.5,11]};const themes={white:['#fff','#222'],cream:['#f4eddd','#332d26'],black:['#171717','#fff']};function el(tag,cls,txt){let e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e}function ensureMini(){if(p.size!=='mini')return;if(p.pages.length<8){let at=p.pages.length-1;p.pages.splice(at,0,...Array.from({length:8-p.pages.length},blank));if(index>=at)index=7;}}
+function changeFormat(next){let old=p.size;if(next===old)return true;let selected=p.pages[index];if(next==='mini'){if(p.pages.length>8){return false;}p.nonMiniPageCount=p.pages.length;let needed=8-p.pages.length, retained=Array.isArray(p.retainedMiniPages)?p.retainedMiniPages:[];let restored=retained.splice(0,needed);p.pages.splice(Math.max(0,p.pages.length-1),0,...restored,...Array.from({length:needed-restored.length},blank));p.retainedMiniPages=retained;}else if(old==='mini'){let count=Number.isInteger(p.nonMiniPageCount)?Math.max(1,Math.min(8,p.nonMiniPageCount)):4;let keep=Math.max(2,count);let removed=p.pages.splice(keep-1,Math.max(0,p.pages.length-keep));p.retainedMiniPages=[...removed,...(Array.isArray(p.retainedMiniPages)?p.retainedMiniPages:[])];}p.size=next;index=p.pages.indexOf(selected);if(index<0)index=Math.min(p.pages.length-1,Math.max(0,p.pages.length-2));layerIndex=0;sheetIndex=0;return true;}
+function sync(){ensureMini();for(let k of ['title','author','size','theme'])$(k).value=p[k];for(let k of ['layout','heading','caption'])$(k).value=p.pages[index][k];render()}function setActionDisabled(action,disabled){for(const button of document.querySelectorAll("button[data-page-action]")){if(button.dataset.pageAction===action)button.disabled=disabled;}}function syncBrowserTitle(){const title=String(p.title??'').trim()||'Untitled zine';document.title=printing?title:title+' | 0xAperture Zine Studio';}function render(){syncBrowserTitle();ensureMini();for(let action of ['addPage()','duplicate()','removePage()'])setActionDisabled(action,p.size==='mini');for(let d of [-1,1])setActionDisabled(`move(${d})`,p.size==='mini'&&(index<1||index>6||index+d<1||index+d>6));let q=p.pages[index];$('coverCopy').hidden=index!==0;syncLayers();syncQR();syncHeading();let railScroll=$('pageRail').scrollLeft;$('pages').replaceChildren();p.pages.forEach((v,i)=>{let b=el('button',i===index?'active':'');b.setAttribute('aria-label','Edit page '+(i+1));let thumb=el('div','rail-thumb');let [bg,fg]=themes[p.theme];thumb.style.background=bg;thumb.style.color=fg; let [tw,th]=sizes[p.size];thumb.style.aspectRatio=tw+'/'+th;renderSpread(thumb,i);v.images.slice(0,photoLimit(i)).forEach((src,j)=>{if(!visiblePhoto(i,j))return;let t=v.photoSettings?.[j]||defaults(j,Math.min(v.images.length,photoLimit(i)),i),f=el('div','rail-photo'),im=el('img');Object.assign(f.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%',height:t.h+'%'});im.src=src;im.alt='';stylePhoto(im,t);im.style.filter=photoFilter(v.appearance?.[j]);f.append(im);thumb.append(f)});if(i===0&&v.heading)thumb.append(el('span','',v.heading.slice(0,45)));b.append(thumb,el('span','',i===0?'COVER':i===p.pages.length-1?'BACK COVER':'PAGE '+(i+1)));b.onclick=()=>{index=i;$('mode').value='reader';sync();$('preview').scrollTop=0};$('pages').append(b)});$('pageRail').scrollLeft=railScroll;renderPhotoControls(q);let [w,h]=sizes[p.size], [paper,ink]=themes[p.theme],book=$('mode').value==='booklet',quarter=book&&p.size==='quarter',mini=book&&p.size==='mini';let preview=$ ('preview');preview.classList.toggle('sheet-preview',book&&!printing);document.body.classList.toggle('viewing-sheets',book&&!printing);$('previewZoom').hidden=!book||printing;let density=printing||$('mode').value==='export'?96:Math.max(1,Math.min(160,(preview.clientWidth-32)/(w*(book?(mini?4:2):1)),(preview.clientHeight-32)/(h*(book&&(mini||quarter)?2:1))))*(book?previewZoom:1);preview.classList.toggle('sheet-preview',book&&!printing);preview.classList.toggle('zoomed-sheet',book&&!printing&&previewZoom>1);document.documentElement.style.cssText=`--text-unit:${density/72}px;--w:${w*density}px;--h:${h*density}px;--pad:${w*density*.0625}px;--paper:${paper};--ink:${ink};--heading:${w*5}px;--body:${w*2.7}px`;document.body.classList.toggle('mini-print',mini);$('printstyle').textContent=`@page{size:${mini?11:quarter?8.5:book?w*2:w}in ${mini?8.5:quarter?11:h}in;margin:0}@media print{.page{--text-unit:1pt;width:${w}in;height:${h}in;--pad:${w*.065}in}.sheet{width:${mini?11:w*2}in;height:${quarter||mini?h*2:h}in;grid-template-columns:repeat(${mini?4:2},${w}in);grid-template-rows:repeat(2,${h}in)}.page.compact > h1{font-size:${w*5}pt}.page.compact > p{font-size:${w*2.7}pt}.page .cover-copy h1{font-size:inherit!important}.page .cover-copy p{font-size:.52em!important}}`;let n=Math.ceil(p.pages.length/4)*4;$('hint').textContent=mini?'Single-sided landscape US Letter, scale 100%, margins None, headers/footers off. Exactly eight pages on one sheet. For non-borderless printers use the safe margins or printer fit setting. Fold into eight panels and slit the center fold across the middle two panels.':quarter?'Portrait Letter, duplex flip on long edge, actual size. Two identical copies per sheet; cut horizontally, collate, fold and staple. '+(n-p.pages.length)+' blank padding pages.':book?`${n} imposed pages, ${(n-p.pages.length)} blank padding pages. Print landscape sheets at actual size, duplex flip on short edge; test one sheet first.`:`${p.pages.length} pages. Select a page to edit.`;let root=$('preview');root.replaceChildren();$('pageCount').textContent=p.pages.length+' pages · '+(book?'Print sheet view':'All pages in reading order');function make(i){let v=p.pages[i],e=el('article','page '+(v?.layout||'text'));e.dataset.pageIndex=i;if(['quarter','mini'].includes(p.size))e.classList.add('compact');if(!v)return e;if(v.images.length){let photos=el('div','photos');v.images.slice(0,photoLimit(i)).forEach((src,j)=>{if(!visiblePhoto(i,j))return;let im=el('img');im.src=src;let t=v.photoSettings?.[j]||defaults(j,Math.min(v.images.length,photoLimit(i)),i);if(t){let frame=el('div','photo-frame');frame.dataset.photo=j;Object.assign(frame.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%',height:t.h+'%'});stylePhoto(im,t);im.style.filter=photoFilter(v.appearance?.[j]);frame.append(im);e.append(frame)}else {im.dataset.photo=j;im.classList.add('auto-photo');photos.append(im)}});if(photos.childNodes.length){if(v.images.length>1)photos.classList.add('two-photos');e.append(photos)}}if(v.layout!=='full')e.append(el('span','num',String(i+1)));for(let [li,t] of (v.layers||[]).entries()){let a=el('div','custom-text',t.layerText);a.dataset.layer=li;Object.assign(a.style,{left:t.x+'%',top:t.y+'%',width:t.width+'%',fontFamily:t.font+", "+(["Stencil","Arial Black","Agency FB","Showcard Gothic","Broadway","Bahnschrift","Franklin Gothic Medium"].includes(t.font)?"Impact, sans-serif":["Brush Script MT","Blackadder ITC","Segoe Print","Lucida Handwriting"].includes(t.font)?"cursive":"Georgia, serif"),fontSize:`calc(${t.fontSize} * var(--text-unit))`,color:t.color,textAlign:t.align,fontWeight:t.bold?'bold':'normal',fontStyle:t.italic?'italic':'normal',transform:`translate(-50%,-50%) rotate(${t.rotation}deg)`});a.style.fontFamily=fontStack(t.font);e.append(a)}if(v.qr){let a=drawQR(v.qr);if(a)e.append(a)}e.querySelectorAll(':scope > h1,:scope > p').forEach((a,j)=>{let key=a.tagName==='H1'?'heading':(i===0&&v.caption&&j===(v.heading?1:0)?'caption':'author');a.dataset.copy=key;let t=v.copyPositions?.[key];if(t){a.classList.add('movable-copy');Object.assign(a.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%'})}});if(i===0)makeCoverCopy(e,v);renderSpread(e,i);return e}if(mini){for(let k=0;k<p.pages.length;k+=8){let s=el('div','sheet mini');s.append(...[6,5,4,3,7,0,1,2].map(i=>make(k+i)));root.append(s)}}else if(book){for(let j=0;j<n/4;j++){for(let pair of [[n-1-2*j,2*j],[2*j+1,n-2-2*j]]){let s=el('div',quarter?'sheet small':'sheet');s.append(...pair.map(make));if(quarter)s.append(...pair.map(make));root.append(s)}}}else p.pages.forEach((v,i)=>{if($('mode').value!=='export'&&i!==index)return;let e=make(i);if(i===index)e.classList.add('selected');e.onclick=()=>{if(index!==i){index=i;sync()}};root.append(e);enableDrag(e,v,i)});fitAllText(root);drawGuides(root,book,quarter,mini,w,h);$('sheetNav').hidden=!book;if(book&&!printing){let sheets=[...root.children];sheetIndex=Math.max(0,Math.min(sheetIndex,sheets.length-1));sheets.forEach((s,i)=>{if(i!==sheetIndex)s.remove()});$('pageCount').textContent=`Sheet ${sheetIndex+1} of ${sheets.length} · ${p.pages.length} pages`;}else if(!book)$('pageCount').textContent=`Page ${index+1} of ${p.pages.length}`;$('status').textContent=q.images.length+' stored photo(s). '+photoLimit(index)+' allowed on this page. '+(q.images.length>photoLimit(index)?'Extra photos retained but hidden.':'')}for(let k of ['title','author','theme'])$(k).oninput=()=>{p[k]=$(k).value;render()};$('size').oninput=()=>{if(!changeFormat($('size').value)){alert('Mini zines require exactly 8 pages. Save your project and reduce it to 8 pages before switching.');$('size').value=p.size;return;}$('mode').value='reader';sync();};for(let k of ['layout','heading','caption'])$(k).oninput=()=>{p.pages[index][k]=$(k).value;render()};$('mode').onchange=render;$('size').onchange=()=>{if($('size').value!==p.size)$('size').oninput();};$('upload').onchange=async e=>{const input=e.target, files=Array.from(input.files||[]), q=p.pages[index], limit=photoLimit(index), status=$('uploadStatus');if(!files.length)return;status.textContent='Importing photographs…';let added=0,errors=[];try{for(const f of files){if(q.images.length>=limit){errors.push('Page photo limit reached ('+limit+').');break}try{let data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(new Error('Cannot read file'));reader.readAsDataURL(f)});if(!/^data:image\/(jpeg|png|webp);base64,/.test(data)){data=await new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>{try{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;c.getContext('2d').drawImage(img,0,0);resolve(c.toDataURL('image/jpeg',.92))}catch(err){reject(err)}};img.onerror=()=>reject(new Error('Unsupported image format'));img.src=data})}q.images.push(data);added++;applyPreset(q,'stack')}catch(err){errors.push(f.name+': '+err.message+' (try JPEG or PNG).')}}}finally{input.value='';render();status.textContent=(added?added+' photograph(s) added. ':'')+errors.join(' ');}};function addPage(){if(p.size==='mini')return;p.pages.splice(++index,0,blank());sync()}function move(d){let j=index+d;if(p.size==='mini'&&(index<1||index>6||j<1||j>6))return;if(j<0||j>=p.pages.length)return;[p.pages[index],p.pages[j]]=[p.pages[j],p.pages[index]];index=j;sync()}function duplicate(){if(p.size==='mini')return;p.pages.splice(index+1,0,JSON.parse(JSON.stringify(p.pages[index])));index++;sync()}function removePage(){if(p.size==='mini')return;if(p.pages.length===1)return;if(confirm('Delete this page?')){p.pages.splice(index,1);index=Math.max(0,index-1);sync()}}function newProject(){if(confirm('Start a new zine? Save your current project first.')){p=fresh();index=0;sync()}}function download(data,name,type){let a=el('a'),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;a.style.display='none';document.body.append(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(url)},120000)}function filename(){return p.title.replace(/[^a-z0-9_-]+/gi,'-')||'zine'}function saveProject(){try{let data=JSON.stringify(p),name=filename()+'.json';$('mobileMore').classList.remove('open');download(data,name,'application/json');if(matchMedia('(max-width:900px), (pointer:coarse) and (max-width:1100px)').matches){let old=$('saveFallback');if(old)old.remove();let d=el('dialog');d.id='saveFallback';d.append(el('p','','Download requested: '+name+'. Check Downloads. If it did not save, use the alternate option below.'));let a=el('a','','Download project again');let url=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.href=url;a.download=name;d.append(a);let file=new File([data],name,{type:'application/json'});if(navigator.canShare?.({files:[file]})){let b=el('button','','Share / save file');b.onclick=async()=>{try{await navigator.share({files:[file]})}catch(e){if(e.name!=='AbortError')alert(e.message)}};d.append(b)}let close=el('button','','Close');close.onclick=()=>d.close();d.append(close);d.addEventListener('close',()=>{URL.revokeObjectURL(url);d.remove()},{once:true});document.body.append(d);d.showModal()}}catch(e){alert('Unable to save project: '+e.message)}} $('load').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!x.pages?.length||!sizes[x.size]||!themes[x.theme]||!x.pages.every(v=>Array.isArray(v.images)&&v.images.every(s=>typeof s==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(s))))throw Error();if(x.retainedMiniPages!==undefined&&(!Array.isArray(x.retainedMiniPages)||!x.retainedMiniPages.every(v=>Array.isArray(v.images)&&v.images.every(s=>typeof s==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(s)))))throw Error();if(x.size==='mini'&&x.pages.length>8){x.size='half';alert('This older mini-zine project has more than 8 pages. Opened as half-letter to preserve all pages.');}p=x;index=0;sync()}catch{alert('Invalid project file')}e.target.value=''};function drawGuides(root,book,quarter,mini,w,h){
+ const val=(id)=>Math.max(0,Math.min(.75,Number($(id).value)||0));
+ const box=(parent,cls,m,W,H)=>{let a=el('div',cls);Object.assign(a.style,{left:100*m/W+'%',right:100*m/W+'%',top:100*m/H+'%',bottom:100*m/H+'%'});parent.append(a)};
+ if($('safeGuide').checked)root.querySelectorAll('.page').forEach(a=>box(a,'guide-safe',val('safeMargin'),w,h));
+ if(!book){if($('printGuide').checked)root.querySelectorAll('.page').forEach(a=>box(a,'guide-print',val('printerMargin'),w,h));return}
+ root.querySelectorAll('.sheet').forEach(sheet=>{
+ let W=w*(mini?4:2),H=h*(mini||quarter?2:1);
+ if($('printGuide').checked)box(sheet,'guide-print',val('printerMargin'),W,H);
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('class','guide-overlay'+($('printMarks').checked?'':' preview-only'));
+ function line(x1,y1,x2,y2,cut){if(!$(cut?'cutGuide':'foldGuide').checked)return;let l=document.createElementNS(ns,'line');for(let [k,v] of Object.entries({x1,y1,x2,y2,stroke:cut?'#d52d32':'#2376bd','stroke-width':cut?1.5:1,'stroke-dasharray':cut?'none':'5 4'}))l.setAttribute(k,v);svg.append(l)}
+ if(mini){[25,50,75].forEach(x=>line(x,0,x,100,false));line(0,50,25,50,false);line(75,50,100,50,false);line(25,50,75,50,true)}else{line(50,0,50,100,false);if(quarter)line(0,50,100,50,true)}sheet.append(svg);
+ });
+}
+for(let id of ['cutGuide','foldGuide','safeGuide','printGuide','printMarks','safeMargin','printerMargin'])$(id).addEventListener('input',()=>render());
+let printRestore=null;
+function preparePrint(){if(printRestore!==null)return;printRestore=$('mode').value;printing=true;document.body.classList.add('preparing-print');$('mode').value='booklet';render();}
+function finishPrint(){if(printRestore===null)return;let old=printRestore;printRestore=null;printing=false;document.body.classList.remove('preparing-print');$('mode').value=old;render();}
+window.addEventListener('beforeprint',preparePrint);
+window.addEventListener('afterprint',finishPrint);
+async function printZine(){if(printRestore!==null)return;try{preparePrint();let root=$('preview');await Promise.all([...root.querySelectorAll('img')].map(async im=>{if(im.decode){try{await im.decode()}catch(e){throw new Error('A photograph could not be loaded.')}}else if(!im.complete){await new Promise((resolve,reject)=>{im.addEventListener('load',resolve,{once:true});im.addEventListener('error',reject,{once:true})})}if(!im.naturalWidth)throw new Error('A photograph could not be loaded.')}));if(document.fonts)await document.fonts.ready;fitAllText(root);await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));window.print();}catch(e){finishPrint();alert('Unable to prepare print: '+e.message);}}
+function exportHTML(){let old=$('mode').value;$('mode').value='export';render();let root=$('preview').cloneNode(true);root.querySelectorAll('.selected,.editable').forEach(e=>e.classList.remove('selected','editable'));root.querySelectorAll('.resize-grip,.guide-overlay,.guide-safe,.guide-print').forEach(e=>e.remove());let doc=document.implementation.createHTMLDocument(p.title);let style=doc.createElement('style');style.textContent=document.querySelector('style').textContent+'\n'+$('printstyle').textContent+'\n'+`html{${document.documentElement.style.cssText}} body{padding:20px} #preview{gap:20px}`;doc.head.append(style);doc.body.append(root);download('<!doctype html>'+doc.documentElement.outerHTML,filename()+'.html','text/html');$('mode').value=old;render()}const fields=['layerText','font','fontSize','rotation','color','x','y','width','align','bold','italic'];function layers(){return p.pages[index].layers??=[]}function syncLayers(){let a=layers();layerIndex=Math.max(0,Math.min(layerIndex,a.length-1));$('layer').replaceChildren(...a.map((t,i)=>{let o=el('option','',`${i+1}. ${t.layerText.slice(0,30)||'Text'}`);o.value=i;return o}));$('layer').value=layerIndex;$('textEditor').hidden=!a.length;if(!a.length)return;let t=a[layerIndex];for(let k of fields){let e=$(k);if(e===document.activeElement)continue;if(e.type==='checkbox')e.checked=!!t[k];else e.value=t[k]}}function addText(){layers().push({layerText:'Your text',font:'Georgia',fontSize:18,rotation:0,color:p.theme==='black'?'#ffffff':'#222222',x:50,y:50,width:80,align:'center',bold:false,italic:false});layerIndex=layers().length-1;render()}function deleteText(){if(layers().length){layers().splice(layerIndex,1);render()}}$('layer').onchange=()=>{layerIndex=Number($('layer').value);syncLayers()};for(let k of fields)$(k).oninput=()=>{let t=layers()[layerIndex],e=$(k);if(!t)return;t[k]=e.type==='checkbox'?e.checked:['number','range'].includes(e.type)?Number(e.value):e.value;render()};
+
+const qrFields={qrUrl:'url',qrCaption:'caption',qrSize:'size',qrX:'x',qrY:'y'};
+function normalizeQRUrl(value){let raw=String(value??'').trim();if(!raw)throw Error('Enter a website URL.');if(/[\s\u0000-\u001f\u007f<>"'`\\]/u.test(raw))throw Error('Website URL contains invalid characters.');if(!/^https?:\/\//i.test(raw)){if(/^[a-z][a-z0-9+.-]*:/i.test(raw)||raw.startsWith('/'))throw Error('Use an HTTP or HTTPS website URL.');raw='https://'+raw;}let u;try{u=new URL(raw)}catch{throw Error('Enter a valid website URL.')}if(!['http:','https:'].includes(u.protocol)||!u.hostname||u.username||u.password||!u.hostname.includes('.'))throw Error('Enter a valid website domain without credentials.');return u.href;}
+function qrMatrix(url){let q=new QRLocal.Code(-1,QRLocal.level);q.addData(normalizeQRUrl(url));q.make();return q;}
+function syncQR(){let q=p.pages[index].qr||{url:'',caption:'',size:32,x:50,y:72};$('qrEditor').hidden=false;for(let [id,k] of Object.entries(qrFields)){if(document.activeElement!==$(id))$(id).value=q[k]}if(!q.url.trim()){$('qrStatus').textContent='Enter a website URL to create a QR code.';return}try{qrMatrix(q.url);$('qrStatus').textContent='Ready: '+normalizeQRUrl(q.url)+' — scan a printed proof before distributing.'}catch(e){$('qrStatus').textContent=e.message||'URL is too long.'}}
+function addQR(back){if(back)index=p.pages.length-1;p.pages[index].qr??={url:'',caption:'',size:32,x:50,y:72};$('mode').value='reader';$('qrEditor').hidden=false;sync();if(compactMedia.matches)selectCompact('QR');$('qrUrl').focus();$('qrUrl').scrollIntoView({block:'nearest'})}
+function removeQR(){delete p.pages[index].qr;$('qrUrl').blur();$('qrCaption').blur();render()}
+for(let [id,k] of Object.entries(qrFields))$(id).oninput=()=>{let q=p.pages[index].qr??={url:'',caption:'',size:32,x:50,y:72};q[k]=$(id).type==='range'?Number($(id).value):$(id).value;if(k==='url'&&q.url.trim()){try{q.url=normalizeQRUrl(q.url)}catch{}}render()};
+function drawQR(v){if(!String(v.url??'').trim())return null;try{let q=qrMatrix(v.url),n=q.getModuleCount(),ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 ${n+8} ${n+8}`);svg.setAttribute('shape-rendering','crispEdges');svg.setAttribute('role','img');svg.setAttribute('aria-label','QR code');let bg=document.createElementNS(ns,'rect');bg.setAttribute('width',n+8);bg.setAttribute('height',n+8);bg.setAttribute('fill','white');svg.append(bg);let path=document.createElementNS(ns,'path'),d='';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))d+=`M${c+4} ${r+4}h1v1h-1z`;path.setAttribute('d',d);path.setAttribute('fill','black');svg.append(path);let a=el('div','qr-layer');Object.assign(a.style,{left:v.x+'%',top:v.y+'%',width:v.size+'%'});a.append(svg);if(v.caption)a.append(el('div','qr-caption',v.caption));return a}catch(err){console.warn('QR rendering failed',err);if(p.pages[index].qr===v)$('qrStatus').textContent='QR error: '+err.message;return null}}
+
+function photoLimit(i){return i===0||i===p.pages.length-1?1:2}
+function defaults(j,n,i=index){let [w,h]=sizes[p.size],m=Math.max(0,Math.min(.75,Number($('safeMargin')?.value)||0)),x=100*m/w,y=100*m/h,g=100*.12/h;let top=i===0?Math.max(y,25):y, bottom=i===0?Math.max(y,17):y, height=100-top-bottom;return n>1?{x,y:top+j*(height+g)/2,w:100-2*x,h:(height-g)/2,fit:'cover',rotation:0}:{x,y:top,w:100-2*x,h:height,fit:'contain',rotation:0}}
+function applyPreset(q,kind){let n=Math.min(q.images.length,photoLimit(index));let old=q.photoSettings||[];q.photoSettings=Array.from({length:n},(_,j)=>{let t=defaults(j,n);if(kind==='side'&&n===2){let a=defaults(0,1),g=3;t={...a,x:a.x+j*(a.w+g)/2,w:(a.w-g)/2,fit:'cover'}}if(kind==='feature'&&n===2){let a=defaults(0,1);t={...a,y:a.y+(j? a.h*.65:0),h:a.h*(j?.35:.62),fit:'cover'}}return {...t,rotation:old[j]?.rotation||0}})}
+function photoPreset(kind){let q=p.pages[index];applyPreset(q,kind==='reset'?'stack':kind);render()}
+function quickPhotoPlacement(t,mode){if(mode==='fit')t.fit='contain';else if(mode==='fill')t.fit='cover';else if(mode==='center'){t.x=(100-t.w)/2;t.y=(100-t.h)/2;}return t;}
+function renderPhotoControls(q){q.appearance=Array.from({length:q.images.length},(_,i)=>photoAppearance(q.appearance?.[i]));let root=$('images');root.replaceChildren();$('upload').disabled=q.images.length>=photoLimit(index);$('mobileUpload').disabled=$('upload').disabled;q.images.forEach((src,i)=>{let section=el('section'),r=el('div','photo-row'),im=el('img','thumb');im.src=src;im.style.filter=photoFilter(q.appearance?.[i]);let b=el('button','','Remove');b.onclick=()=>{q.images.splice(i,1);q.appearance?.splice(i,1);q.photoSettings?.splice(i,1);applyPreset(q,'stack');render()};r.append(im,el('span','',`Photo ${i+1}`),b);section.append(r);if(!visiblePhoto(index,i)){section.append(el('p','muted','Original spread photo retained. Remove the spread to edit this individual frame.'));root.append(section);return;}section.append(appearanceControls(`Photo ${i+1} appearance`,()=>q.appearance?.[i],a=>{(q.appearance??=[])[i]=a}));if(i>=photoLimit(index)){section.append(el('p','muted','Hidden on this page'));root.append(section);return}let t=(q.photoSettings??=[])[i]??=defaults(i,Math.min(q.images.length,photoLimit(index)));let toggle=el('button','','Reset to automatic layout');toggle.onclick=()=>{q.photoSettings??=[];q.photoSettings[i]=defaults(i,Math.min(q.images.length,photoLimit(index)));render()};section.append(toggle);let quick=el('div','quick-photo-placement');for(let [mode,label,tip] of [['fit','Fit','Show entire photo inside current frame'],['fill','Fill','Fill current frame without stretching'],['center','Center','Center frame on page without resizing']]){let b=el('button','',label);b.type='button';b.title=tip;b.setAttribute('aria-label',tip);b.onclick=()=>{quickPhotoPlacement(t,mode);render()};quick.append(b)}section.append(quick);section.append(el('p','muted','Fit and Fill use the current frame. Center moves the frame to the page center.'));let fill=el('button','','Fill page');fill.onclick=()=>{q.photoSettings??=[];q.photoSettings[i]={x:0,y:0,w:100,h:100,fit:'cover'};render()};section.append(fill);let spread=el('button','','Span facing pages');spread.type='button';spread.disabled=!spreadPair(index);spread.dataset.spreadAction='true';spread.onclick=()=>setSpread(q,i);section.append(spread);if(spread.disabled)section.append(el('div','muted','Spreads require two interior facing pages. Select an interior page.'));if(t){let controls=el('div','text-controls');for(let [k,label,min,max] of [['w','Width',5,100],['h','Height',5,100],['x','Left',-100,100],['y','Top',-100,100]]){let l=el('label','',label+' (%)'),v=el('input');v.type='number';v.min=min;v.max=max;v.value=t[k];v.onchange=()=>{t[k]=Math.max(min,Math.min(max,Number(v.value)||0));render()};l.append(v);controls.append(l)}let l=el('label','','Image fit'),sel=el('select');for(let [value,name] of [['contain','Fit entire photo'],['cover','Fill / crop'],['fill','Stretch (distort)']]){let o=el('option','',name);o.value=value;sel.append(o)}sel.value=t.fit;sel.onchange=()=>{t.fit=sel.value;render()};l.append(sel);controls.append(l);let rot=el('label','','Rotation (°)'),ri=el('input');ri.type='number';ri.min=-360;ri.max=360;ri.step=1;ri.value=t.rotation||0;ri.onchange=()=>{t.rotation=Number(ri.value)||0;render()};rot.append(ri);controls.append(rot);section.append(controls)}root.append(section)})}
+
+function enableDrag(page,v,i){
+ page.classList.add('editable');
+ const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+ function bounds(a){let r=a.getBoundingClientRect(),b=page.getBoundingClientRect();return {x:(r.left-b.left)/b.width*100,y:(r.top-b.top)/b.height*100,w:r.width/b.width*100,h:r.height/b.height*100}}
+ function wire(a,t,kind,j){
+  if(kind==='photo'){let grip=el('span','resize-grip');grip.title='Drag to resize';a.append(grip)}
+  a.addEventListener('pointerdown',ev=>{if(ev.button!==0)return;ev.preventDefault();ev.stopPropagation();let resize=ev.target.classList.contains('resize-grip'),b=page.getBoundingClientRect(),sx=ev.clientX,sy=ev.clientY,initial={...t};a.setPointerCapture(ev.pointerId);
+   function drag(e){let dx=(e.clientX-sx)/b.width*100,dy=(e.clientY-sy)/b.height*100;if(resize){t.w=clamp(initial.w+dx,5,100);t.h=clamp(initial.h+dy,5,100);a.style.width=t.w+'%';a.style.height=t.h+'%';if(kind==='photo'){let im=a.querySelector('img');if(im)stylePhoto(im,t)}}else{t.x=clamp(initial.x+dx,-100,100);t.y=clamp(initial.y+dy,-100,100);a.style.left=t.x+'%';a.style.top=t.y+'%';if(kind==='copy'||kind==='layer')fitText(a,t,kind==='layer')}}
+   function end(){a.removeEventListener('pointermove',drag);a.removeEventListener('pointerup',end);a.removeEventListener('pointercancel',end);index=i;if(kind==='layer')layerIndex=j;sync()}
+   a.addEventListener('pointermove',drag);a.addEventListener('pointerup',end);a.addEventListener('pointercancel',end);
+  });
+ }
+ // Convert automatic photos to free frames only when the user starts dragging.
+ page.querySelectorAll('.auto-photo').forEach(im=>{im.addEventListener('pointerdown',ev=>{ev.preventDefault();ev.stopPropagation();let j=Number(im.dataset.photo);let all=[...page.querySelectorAll('.auto-photo')];v.photoSettings??=[];all.forEach(old=>{let k=Number(old.dataset.photo),t={...bounds(old),fit:getComputedStyle(old).objectFit==='cover'?'cover':'contain'};v.photoSettings[k]=t;let frame=el('div','photo-frame');frame.dataset.photo=k;Object.assign(frame.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%',height:t.h+'%'});let clone=old.cloneNode();clone.classList.remove('auto-photo');clone.style.objectFit=t.fit;frame.append(clone);page.append(frame);old.style.visibility='hidden';wire(frame,t,'photo',k);if(k===j)frame.dispatchEvent(new PointerEvent('pointerdown',{pointerId:ev.pointerId,clientX:ev.clientX,clientY:ev.clientY,button:0,bubbles:true}))})})});
+ page.querySelectorAll('.photo-frame').forEach(a=>{let j=Number(a.dataset.photo);if(!Number.isInteger(j))return;let t=(v.photoSettings??=[])[j]??=defaults(j,Math.min(v.images.length,photoLimit(i)),i);wire(a,t,'photo',j)});
+ page.querySelectorAll('.custom-text').forEach(a=>wire(a,v.layers[Number(a.dataset.layer)],'layer',Number(a.dataset.layer)));
+ page.querySelectorAll('[data-copy]').forEach(a=>{a.style.pointerEvents='auto';a.style.cursor='move';a.style.touchAction='none';let key=a.dataset.copy;if(key==='heading')wire(a,headingStyle(v),'copy');else if(v.copyPositions?.[key])wire(a,v.copyPositions[key],'copy');else a.addEventListener('pointerdown',ev=>{let t=bounds(a);v.copyPositions??={};v.copyPositions[key]=t;a.classList.add('movable-copy');Object.assign(a.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%'});wire(a,t,'copy');a.dispatchEvent(new PointerEvent('pointerdown',{pointerId:ev.pointerId,clientX:ev.clientX,clientY:ev.clientY,button:0,bubbles:true}))},{once:true})});
+}
+function headingStyle(v){return v.headingStyle??={x:v.copyPositions?.heading?.x??8,y:v.copyPositions?.heading?.y??5,w:v.copyPositions?.heading?.w??84,font:'Georgia',size:p.size==='mini'?15:28,color:p.theme==='black'?'#ffffff':'#222222',align:'center',rotation:0}}
+function syncHeading(){let root=$('headingControls');if(index!==0)return;let t=headingStyle(p.pages[0]);if(root.contains(document.activeElement))return;root.replaceChildren();for(let [k,label,opts] of [['font','Font',[...$('font').options].map(o=>o.value)],['align','Alignment',['left','center','right']],['size','Size (pt; hover heading for fitted size)',null],['rotation','Rotation (°)',null],['color','Color',null],['x','Left (%)',null],['y','Top (%)',null],['w','Width (%)',null]]){let l=el('label','',label),a=el(opts?'select':'input');if(opts){for(let v of opts){let o=el('option','',v);o.value=v;a.append(o)}}else a.type=k==='color'?'color':'number';a.value=t[k];if(k==='size'){a.min=4;a.max=144;a.step=1;}a.onchange=()=>{t[k]=a.type==='number'?Number(a.value):a.value;if(k==='size')t[k]=Math.max(4,Math.min(144,t[k]||15));render()};l.append(a);root.append(l)}}
+function rotatedFitScale(w,h,r){let c=Math.abs(Math.cos(r*Math.PI/180)),d=Math.abs(Math.sin(r*Math.PI/180));return Math.min(1,w/(c*w+d*h),h/(d*w+c*h));}
+function stylePhoto(im,t){let r=((t.rotation||0)%360+360)%360;im.style.objectFit=t.fit;im.style.transform=`translate(-50%,-50%) rotate(${r}deg)`;im.style.position='absolute';im.style.left='50%';im.style.top='50%';let [w,h]=sizes[p.size],W=t.w*w,H=t.h*h;if(r===90||r===270){let ratio=H/W;im.style.width=ratio*100+'%';im.style.height=100/ratio+'%'}else if(t.fit==='contain'&&r!==0){let scale=rotatedFitScale(W,H,r);im.style.width=scale*100+'%';im.style.height=scale*100+'%'}else{im.style.width='100%';im.style.height='100%'}}
+function spreadPair(i){let left=i%2===1?i:i-1;return left>=1&&left+1<p.pages.length-1?[left,left+1]:null}
+function setSpread(q,j){let pair=spreadPair(index);if(!pair)return;if(!q.images[j])return; if(pair.some(k=>p.pages[k].spread)){if(!confirm('Replace the existing facing-page spread? Original photos are retained.'))return;let ids=new Set(pair.map(k=>p.pages[k].spread?.id).filter(Boolean));p.pages.forEach(v=>{if(ids.has(v.spread?.id))delete v.spread})}let id=Date.now().toString(),src=q.images[j],rotation=q.photoSettings?.[j]?.rotation||0;pair.forEach((k,side)=>p.pages[k].spread={id,src,side,rotation,appearance:{...photoAppearance(q.appearance?.[j])}});render()}
+function activeSpread(i){let t=p.pages[i]?.spread,pair=spreadPair(i);return t&&pair&&pair.every(k=>p.pages[k].spread?.id===t.id)?t:null;}
+function visiblePhoto(i,j){let v=p.pages[i],t=activeSpread(i);return !t||j!==v.images.indexOf(t.src);}
+function renderSpread(e,i){let t=activeSpread(i);if(!t)return;let f=el('div','spread-frame'),im=el('img');im.src=t.src;im.style.filter=photoFilter(t.appearance);let r=((t.rotation%360)+360)%360,[w,h]=sizes[p.size];Object.assign(im.style,{position:'absolute',left:t.side?'0%':'100%',top:'50%',width:(r===90||r===270?h/w*100:200)+'%',height:(r===90||r===270?2*w/h*100:100)+'%',objectFit:'cover',transform:`translate(-50%,-50%) rotate(${r}deg)`});f.append(im);e.append(f)}
+const oldPhotoControls=renderPhotoControls;renderPhotoControls=function(q){oldPhotoControls(q);if(q.spread){$('images').prepend(appearanceControls('Facing-page spread appearance',()=>q.spread.appearance,a=>{p.pages.forEach(v=>{if(v.spread?.id===q.spread.id)v.spread.appearance={...a}})}));let b=el('button','','Remove two-page spread');b.onclick=()=>{let id=q.spread.id;p.pages.forEach(v=>{if(v.spread?.id===id)delete v.spread});render()};$('images').prepend(b)}};
+
+function fontStack(f){let mono=['Special Elite','Space Mono','ABC Whyte Mono','Ribbon-Face Typewriter','X Typewriter','Courier Prime','Courier New'];let display=['Rubik Dirt','Rubik Glitch','Permanent Marker','Bebas Neue','Oswald','Black Ops One','Impact','Stencil','Arial Black','Agency FB','Showcard Gothic','Broadway','Bahnschrift','Franklin Gothic Medium'];return `"${f}", ${mono.includes(f)?'"Courier New", monospace':display.includes(f)?'Impact, sans-serif':['Brush Script MT','Blackadder ITC','Segoe Print','Lucida Handwriting'].includes(f)?'cursive':'Georgia, serif'}`}
+function makeCoverCopy(e,v){if(v.heading||v.caption){let t=headingStyle(v),a=el('div','cover-copy movable-copy');a.dataset.copy='heading';Object.assign(a.style,{fontFamily:fontStack(t.font),fontSize:`calc(${t.size} * var(--text-unit))`,color:t.color,textAlign:t.align});if(v.heading)a.append(el('h1','',v.heading));if(v.caption)a.append(el('p','',v.caption));e.append(a)}if(p.author){let a=el('div','cover-imprint',p.author);e.append(a)}}
+function fitText(a,t,center){let page=a.closest('.page'),W=page.offsetWidth,H=page.offsetHeight;if(!W||!H)return;let [w,h]=sizes[p.size],m=Math.max(0,Math.min(.75,Number($('safeMargin').value)||0)),mx=m/w*W,my=m/h*H,aw=W-2*mx,ah=H-2*my;let width=Math.max(1,Math.min(aw,W*(Number(center?t.width:t.w)||80)/100));if(!center&&a.classList.contains('cover-copy')){a.style.width=width/W*100+'%';a.style.transform='none';if(a.offsetHeight>ah)width=aw;}let angle=Number(t.rotation)||0,rad=angle*Math.PI/180,c=Math.abs(Math.cos(rad)),d=Math.abs(Math.sin(rad));a.style.width=width/W*100+'%';a.style.transform='none';let height=a.offsetHeight,bw=c*width+d*height,bh=d*width+c*height,scale=Math.min(1,aw/Math.max(1,bw),ah/Math.max(1,bh));let cx=W*(Number(t.x)||0)/100+(center?0:width/2),cy=H*(Number(t.y)||0)/100+(center?0:height/2);cx=Math.max(mx+bw*scale/2,Math.min(W-mx-bw*scale/2,cx));cy=Math.max(my+bh*scale/2,Math.min(H-my-bh*scale/2,cy));a.style.left=cx/W*100+'%';a.style.top=cy/H*100+'%';a.style.transform=`translate(-50%,-50%) rotate(${angle}deg) scale(${scale})`;if(!center&&a.classList.contains('cover-copy'))a.title=scale<.995?`Requested ${t.size} pt; fitted ${(t.size*scale).toFixed(1)} pt to safe margins`:`Heading ${t.size} pt`;}
+function fitAllText(root){root.querySelectorAll('.page').forEach(page=>{let a=page.querySelector('.cover-copy');if(a)fitText(a,headingStyle(p.pages[0]),false);let i=Number(page.dataset.pageIndex);if(Number.isInteger(i)&&p.pages[i])page.querySelectorAll('.custom-text').forEach(a=>fitText(a,p.pages[i].layers[Number(a.dataset.layer)],true));let imprint=page.querySelector('.cover-imprint');if(imprint){let [w,h]=sizes[p.size],m=Math.max(0,Math.min(.75,Number($('safeMargin').value)||0));Object.assign(imprint.style,{left:100*m/w+'%',right:100*m/w+'%',bottom:100*m/h+'%'})}})}
+
+function mobilePanel(panel){document.body.dataset.mobilePanel=panel;$('mobileCanvas').setAttribute('aria-pressed',panel==='canvas');$('mobileSettings').setAttribute('aria-pressed',panel==='settings');if(panel==='canvas'&&!printing)requestAnimationFrame(()=>render());}
+$('mobileUpload').onchange=$('upload').onchange;function toggleMobilePreview(){previewZoom=1; $('mode').value=$('mode').value==='booklet'?'reader':'booklet';sheetIndex=0;render(); }
+let previewZoom=1;function changePreviewZoom(factor){previewZoom=factor===0?1:Math.max(1,Math.min(4,previewZoom*factor));render();$('preview').scrollTo(0,0)}
+let mobileResizeTimer;window.addEventListener('resize',()=>{clearTimeout(mobileResizeTimer);mobileResizeTimer=setTimeout(()=>{if(!printing&&(document.body.dataset.mobilePanel==='canvas'||!matchMedia('(max-width:900px)').matches)&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))render()},180)});
+
+function photoAppearance(a){const clamp=v=>Number.isFinite(Number(v))&&v!=null?Math.max(50,Math.min(150,Number(v))):100;return {mono:a?.mono===true,brightness:clamp(a?.brightness),contrast:clamp(a?.contrast)}}
+function photoFilter(a){a=photoAppearance(a);return `grayscale(${a.mono?100:0}%) brightness(${a.brightness}%) contrast(${a.contrast}%)`}
+function appearanceControls(title,get,set){let d=el('details','photo-appearance');d.open=true;d.append(el('summary','',title));let a=photoAppearance(get());let l=el('label','','Color mode'),sel=el('select');for(let [v,n] of [['color','Original color'],['mono','Black & white']]){let o=el('option','',n);o.value=v;sel.append(o)}sel.value=a.mono?'mono':'color';sel.onchange=()=>{a.mono=sel.value==='mono';set({...a});render()};l.append(sel);d.append(l);for(let k of ['brightness','contrast']){let l=el('label','',k[0].toUpperCase()+k.slice(1)+' '),out=el('span','',a[k]+'%'),r=el('input');r.type='range';r.min=50;r.max=150;r.step=1;r.value=a[k];r.oninput=()=>{out.textContent=r.value+'%'};r.onchange=()=>{a[k]=Number(r.value);set({...a});render()};l.append(out,r);d.append(l)}let bar=el('div','toolbar'),reset=el('button','','Reset to original'),all=el('button','','Apply to all photos');reset.onclick=()=>{set(photoAppearance());render()};all.onclick=()=>{if(!confirm('Apply these color, brightness and contrast settings to every photograph and spread in this zine?'))return;p.pages.forEach(v=>{v.appearance=v.images.map(()=>({...a}));if(v.spread)v.spread.appearance={...a}});render()};bar.append(reset,all);d.append(bar);return d}
+
+
+// Compact workspace: move existing controls, preserving their IDs and handlers.
+const compactMedia={matches:true};
+const compactAside=document.querySelector('aside'), originalAside=[...compactAside.children];
+const compactPanels={}; let compactTool='Photo';
+const compactIcons={Page:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M10 9v12"/>',Photo:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 17 6-6 4 4 3-3 5 5"/>',Text:'<path d="M4 5h16M12 5v14M8 19h8"/>',Style:'<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18" fill="currentColor"/>',QR:'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v7h-7"/>',Publish:'<path d="M6 8V3h12v5M6 17H3V9h18v8h-3M6 14h12v7H6z"/>',Settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/>'};
+function compactIcon(k){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+compactIcons[k]+'</svg>'}
+const dock=el('div');dock.id='compactDock';dock.setAttribute('role','group');dock.setAttribute('aria-label','Editing tools');
+for(const k of ['Page','Photo','Text','Style','QR','Publish','Settings']){let panel=el('div','compact-panel');panel.dataset.tool=k;compactPanels[k]=panel;if(k!=='Settings'){let b=el('button');b.type='button';b.dataset.tool=k;b.innerHTML=compactIcon(k)+'<span>'+k+'</span>';b.onclick=()=>toggleWorkspaceTool(k);dock.append(b)}}
+const gear=el('button');gear.id='compactGear';gear.type='button';gear.title='Publication settings';gear.setAttribute('aria-label','Publication settings');gear.innerHTML=compactIcon('Settings');gear.onclick=()=>selectCompact('Settings');document.querySelector('.mobile-actions').prepend(gear);const settingsDock=el('button');settingsDock.type='button';settingsDock.dataset.tool='Settings';settingsDock.innerHTML=compactIcon('Settings')+'<span>Settings</span>';settingsDock.onclick=()=>toggleWorkspaceTool('Settings');dock.append(settingsDock);
+const pub=compactAside.querySelector('.publication-fields'), pubFields=[...pub.children], guide=document.querySelector('.guide-controls'), guideAnchor=document.createComment('guide position');guide.before(guideAnchor);
+function selectCompact(k){document.body.classList.remove("tools-collapsed");compactTool=k;if(k==='QR'){$('qrEditor').hidden=false;syncQR();}for(const [name,panel] of Object.entries(compactPanels))panel.classList.toggle('active',name===k);for(const b of dock.children)b.setAttribute('aria-pressed',String(b.dataset.tool===k));gear.setAttribute('aria-pressed',String(k==='Settings'));}
+function refreshWorkspaceSize(){requestAnimationFrame(()=>{if(!printing)render()})}function toggleWorkspaceTool(k){if(compactTool===k&&!document.body.classList.contains('tools-collapsed')){document.body.classList.add('tools-collapsed');for(const b of dock.children)b.setAttribute('aria-pressed','false')}else selectCompact(k);refreshWorkspaceSize()}$('railToggle').onclick=()=>{let collapsed=document.body.classList.toggle('rail-collapsed');$('railToggle').textContent=collapsed?'›':'‹';$('railToggle').setAttribute('aria-expanded',String(!collapsed));refreshWorkspaceSize()};
+function compactLayout(){if(compactMedia.matches){compactAside.prepend(dock);for(const panel of Object.values(compactPanels))compactAside.append(panel);const a=originalAside;compactPanels.Settings.append(a[2],a[0]);compactPanels.Style.append(pubFields[3]);compactPanels.Page.append(a[3],a[4],a[6],a[7]);compactPanels.Text.append(a[8],a[9]);compactPanels.QR.append(a[10]);compactPanels.Photo.append(a[11],a[12],a[13],a[14],a[15],a[16]);compactPanels.Publish.append(guide);guide.open=true;a[1].hidden=true;a[5].hidden=true;selectCompact(compactTool);}else{for(const n of originalAside){n.hidden=n===originalAside[8]?index!==0:false;compactAside.append(n)}pub.append(...pubFields);guideAnchor.after(guide);dock.remove();for(const panel of Object.values(compactPanels))panel.remove();}}
+// Keep advanced photo geometry collapsed across re-renders on phones.
+const placementOpen=new Set();const compactPhotoRender=renderPhotoControls;renderPhotoControls=function(q){compactPhotoRender(q);if(!compactMedia.matches)return;[...$('images').querySelectorAll(':scope > section')].forEach((section,j)=>{let nodes=[...section.children].filter(n=>(n.tagName==='BUTTON'&&!n.dataset.spreadAction)||n.classList.contains('text-controls'));if(!nodes.length)return;let d=el('details','compact-placement'),key=index+':'+j;d.open=placementOpen.has(key);d.append(el('summary','','Placement & rotation'));nodes.forEach(n=>d.append(n));d.ontoggle=()=>{if(d.open)placementOpen.add(key);else placementOpen.delete(key)};section.append(d)})};
+// Select the relevant dock when touching a canvas element; existing drag logic remains intact.
+$('preview').addEventListener('pointerdown',e=>{if(!compactMedia.matches||printing||$('mode').value!=='reader')return;let a=e.target.closest('.photo-frame,.auto-photo,.spread-frame,.cover-copy,.custom-text,.qr-layer');if(!a)return;if(a.matches('.photo-frame,.auto-photo,.spread-frame'))selectCompact('Photo');else if(a.matches('.qr-layer'))selectCompact('QR');else{selectCompact('Text');if(a.matches('.custom-text')){layerIndex=Number(a.dataset.layer);syncLayers();compactPanels.Text.querySelector('details:last-child').open=true}}},true);
+compactLayout();
+
+sync();
+
+
+const foldingGuideDocs = {"mini": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>Zine Studio folding guide</title><style>body{font:14px system-ui;color:#222;background:white;margin:16px}h1{font-size:22px}h2{font-size:16px;margin:8px 0}section{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;break-inside:avoid;margin:10px 0;border-bottom:1px solid #ddd;padding-bottom:8px}svg{width:100%;height:auto}p{margin:4px 0;line-height:1.4}@page{size:auto;margin:12mm}@media print{body{margin:0}}</style><h1>0xAperture | Zine Studio</h1><p>Folding guide \u00b7 8-page mini-zine</p><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"mini assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M70 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M190 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M10 82H250\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M70 82H190\" stroke=\"#b52d2d\" stroke-width=\"3\"/><text x=\"40\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 40 46)\">7</text><text x=\"100\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 100 46)\">6</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 160 46)\">5</text><text x=\"220\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 220 46)\">4</text><text x=\"40\" y=\"118\" text-anchor=\"middle\" >8</text><text x=\"100\" y=\"118\" text-anchor=\"middle\" >1</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" >2</text><text x=\"220\" y=\"118\" text-anchor=\"middle\" >3</text></svg><div><h2>1. Print and check</h2><p>Print one-sided, landscape US Letter, actual size (100%). The top row is upside down; page 1 is the front and page 8 the back. Blue dashed lines are folds; red is the only slit.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"mini assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M70 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M190 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M10 82H250\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M70 82H190\" stroke=\"#b52d2d\" stroke-width=\"3\"/><text x=\"40\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 40 46)\">7</text><text x=\"100\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 100 46)\">6</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 160 46)\">5</text><text x=\"220\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 220 46)\">4</text><text x=\"40\" y=\"118\" text-anchor=\"middle\" >8</text><text x=\"100\" y=\"118\" text-anchor=\"middle\" >1</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" >2</text><text x=\"220\" y=\"118\" text-anchor=\"middle\" >3</text></svg><div><h2>2. Crease the sheet</h2><p>Fold lengthwise and unfold. Fold crosswise in half and unfold, then fold each short edge to the center. Unfold to reveal eight panels.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"mini assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M70 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M190 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M10 82H250\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M70 82H190\" stroke=\"#b52d2d\" stroke-width=\"3\"/><text x=\"40\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 40 46)\">7</text><text x=\"100\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 100 46)\">6</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 160 46)\">5</text><text x=\"220\" y=\"46\" text-anchor=\"middle\" transform=\"rotate(180 220 46)\">4</text><text x=\"40\" y=\"118\" text-anchor=\"middle\" >8</text><text x=\"100\" y=\"118\" text-anchor=\"middle\" >1</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" >2</text><text x=\"220\" y=\"118\" text-anchor=\"middle\" >3</text></svg><div><h2>3. Cut the center slit</h2><p>With the sheet flat, cut only along the red center segment, between the two outer quarter-fold intersections. Do not cut to the sheet edges.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"push assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 82L85 82 130 30 175 82 240 82 M85 82L130 134 175 82\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M15 65L65 65m-10 -7 10 7 -10 7 M245 65L195 65m10 -7 -10 7 10 7\" fill=\"none\" stroke=\"#2563a0\" stroke-width=\"3\"/></svg><div><h2>4. Collapse and finish</h2><p>Fold lengthwise with the printed faces outward. Push the short ends toward each other until the slit opens into a diamond, then collapse into a cross. Wrap the panels around the new cover fold until page 1 is front and page 8 is back. Check reading order.</p></div></section><p>Proof before production. Printer margins and duplex settings vary. Green guides indicate safe area; gray guides indicate printer limits.</p></html>", "quarter": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>Zine Studio folding guide</title><style>body{font:14px system-ui;color:#222;background:white;margin:16px}h1{font-size:22px}h2{font-size:16px;margin:8px 0}section{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;break-inside:avoid;margin:10px 0;border-bottom:1px solid #ddd;padding-bottom:8px}svg{width:100%;height:auto}p{margin:4px 0;line-height:1.4}@page{size:auto;margin:12mm}@media print{body{margin:0}}</style><h1>0xAperture | Zine Studio</h1><p>Folding guide \u00b7 Quarter Letter</p><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"quarter assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><path d=\"M10 82H250\" stroke=\"#b52d2d\" stroke-width=\"3\"/><text x=\"70\" y=\"46\">Back</text><text x=\"175\" y=\"46\">Front</text><text x=\"70\" y=\"118\">Back</text><text x=\"175\" y=\"118\">Front</text></svg><div><h2>1. Print and cut</h2><p>The quarter-letter booklet layout repeats each page pair twice on a sheet. Print a proof first; cut horizontally between the duplicate rows to create two sets.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>2. Fold and assemble</h2><p>Keep each set separate. Match front and reverse pairs, fold each strip down the center, nest in reading order and staple if desired. Check duplex alignment with a proof.</p></div></section><p>Proof before production. Printer margins and duplex settings vary. Green guides indicate safe area; gray guides indicate printer limits.</p></html>", "half": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>Zine Studio folding guide</title><style>body{font:14px system-ui;color:#222;background:white;margin:16px}h1{font-size:22px}h2{font-size:16px;margin:8px 0}section{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;break-inside:avoid;margin:10px 0;border-bottom:1px solid #ddd;padding-bottom:8px}svg{width:100%;height:auto}p{margin:4px 0;line-height:1.4}@page{size:auto;margin:12mm}@media print{body{margin:0}}</style><h1>0xAperture | Zine Studio</h1><p>Folding guide \u00b7 Half Letter</p><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>1. Print a proof</h2><p>Print booklet pairs at actual size. For duplex, choose the flip setting that keeps both sides upright; test one sheet before printing the full run.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>2. Fold and nest</h2><p>Fold each sheet along its center, nest the sheets in reading order, and staple along the spine if desired. The outside pair contains the back and front covers.</p></div></section><p>Proof before production. Printer margins and duplex settings vary. Green guides indicate safe area; gray guides indicate printer limits.</p></html>", "a5": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>Zine Studio folding guide</title><style>body{font:14px system-ui;color:#222;background:white;margin:16px}h1{font-size:22px}h2{font-size:16px;margin:8px 0}section{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;break-inside:avoid;margin:10px 0;border-bottom:1px solid #ddd;padding-bottom:8px}svg{width:100%;height:auto}p{margin:4px 0;line-height:1.4}@page{size:auto;margin:12mm}@media print{body{margin:0}}</style><h1>0xAperture | Zine Studio</h1><p>Folding guide \u00b7 A5</p><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>1. Print a proof</h2><p>Use paper large enough for the two-page A5 spread (A4 landscape). Print at actual size and verify duplex orientation.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>2. Fold and nest</h2><p>Fold the paired sheets at the center, nest in reading order, and staple if desired.</p></div></section><p>Proof before production. Printer margins and duplex settings vary. Green guides indicate safe area; gray guides indicate printer limits.</p></html>", "letter": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>Zine Studio folding guide</title><style>body{font:14px system-ui;color:#222;background:white;margin:16px}h1{font-size:22px}h2{font-size:16px;margin:8px 0}section{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;break-inside:avoid;margin:10px 0;border-bottom:1px solid #ddd;padding-bottom:8px}svg{width:100%;height:auto}p{margin:4px 0;line-height:1.4}@page{size:auto;margin:12mm}@media print{body{margin:0}}</style><h1>0xAperture | Zine Studio</h1><p>Folding guide \u00b7 Full Letter</p><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>1. Print a proof</h2><p>Two full Letter pages side by side require 17 \u00d7 11 inch paper. Use the correct paper size and actual-size printing; do not assume a Letter printer can print the spread.</p></div></section><section><svg viewBox=\"0 0 260 164\" role=\"img\" aria-label=\"fold assembly diagram\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"240\" height=\"144\" fill=\"#fff\" stroke=\"#333\"/><path d=\"M130 10V154\" stroke=\"#2563a0\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"85\" text-anchor=\"middle\">Back</text><text x=\"190\" y=\"85\" text-anchor=\"middle\">Front</text></svg><div><h2>2. Assemble</h2><p>Fold paired sheets at the center, nest in reading order and bind if desired. Verify the front and back covers before production.</p></div></section><p>Proof before production. Printer margins and duplex settings vary. Green guides indicate safe area; gray guides indicate printer limits.</p></html>"};
+$('openFoldingGuide').onclick=()=>{ $('foldingGuideFrame').srcdoc=foldingGuideDocs[p.size]||foldingGuideDocs.half; $('foldingGuideDialog').showModal(); };
+$('closeFoldingGuide').onclick=()=>$('foldingGuideDialog').close();
+$('printFoldingGuide').onclick=()=>{const frame=$('foldingGuideFrame');if(frame.contentDocument?.readyState==='complete'){frame.contentWindow.focus();frame.contentWindow.print();}};
+function publicationSummary(size,count){const mini=size==='mini',sides=mini?Math.ceil(count/8):2*Math.ceil(count/4);return {count,sides,sheets:mini?sides:sides/2,padding:mini?0:Math.ceil(count/4)*4-count,copies:size==='quarter'?2:1};}
+function effectiveDpi(px,py,w,h,fit){return (fit==='cover'?Math.min:Math.max)(px/w,py/h);}
+function preflightImage(src){return new Promise(resolve=>{let im=new Image(),timer=setTimeout(()=>resolve(null),5000);im.onload=()=>{clearTimeout(timer);resolve([im.naturalWidth,im.naturalHeight])};im.onerror=()=>{clearTimeout(timer);resolve(null)};im.src=src;});}
+async function runPreflight(){const out=$('preflightResults'),btn=$('runPreflight');btn.disabled=true;out.replaceChildren(el('p','muted','Checking active pages…'));try{const size=p.size,[W,H]=sizes[size],pages=p.pages.slice(),m=Math.max(0,Math.min(.75,Number($('safeMargin').value)||0)),summary=publicationSummary(size,pages.length),rows=[],jobs=[],seen=new Set();const add=(level,msg)=>rows.push({level,msg});const edge=(x,y,w,h)=>x*W/100<m-.001||y*H/100<m-.001||(x+w)*W/100>W-m+.001||(y+h)*H/100>H-m+.001;
+if(size==='mini'&&pages.length!==8)add('Warning','Mini-zine requires exactly eight pages.');else add('OK','Page count supported by current print layout.');if(summary.padding)add('Info',`${summary.padding} blank padding pages added by print layout.`);
+function photo(src,t,label,spread=false){jobs.push((async()=>{let dim=await preflightImage(src);if(!dim||!dim[0]||!dim[1]){add('Warning',label+': image dimensions unavailable.');return}let w=spread?2*W:t.w*W/100,h=spread?H:t.h*H/100,r=((Number(t.rotation)||0)%360+360)%360;if(r===90||r===270)[w,h]=[h,w];else if(t.fit==='contain'&&r){let k=rotatedFitScale(w,h,r);w*=k;h*=k;}if(!(w>0&&h>0)){add('Warning',label+': invalid frame dimensions.');return}let dpi=Math.floor(effectiveDpi(dim[0],dim[1],w,h,t.fit));add(dpi<150?'Warning':dpi<200?'Caution':'OK',`${label}: estimated ${dpi} DPI (${dpi>=300?'excellent':dpi>=200?'good':dpi>=150?'acceptable with caution':'low resolution'}).`);})());}
+pages.forEach((v,i)=>{let label=`Page ${i+1}`,n=Math.min(v.images.length,photoLimit(i)),validSpread=v.spread&&spreadPair(i)&&spreadPair(i).every(k=>pages[k]?.spread?.id===v.spread.id);let hasQR=false;if(String(v.qr?.url||'').trim()){try{let q=qrMatrix(v.qr.url),s=v.qr.size*W/100,modules=q.getModuleCount()+8;hasQR=true;if(s<.8||s/modules*25.4<.4)add('Warning',`${label}: QR may be too small (${s.toFixed(2)} in, ${(s/modules*25.4).toFixed(2)} mm/module).`);else add('OK',`${label}: QR size estimate acceptable; scan a proof.`);if(edge(v.qr.x-v.qr.size/2,v.qr.y-s/H*50,v.qr.size,s/H*100))add('Warning',`${label}: QR near safe edge; check caption and quiet zone.`);}catch(e){add('Warning',`${label}: invalid QR URL or encoding.`);}}if(!n&&!validSpread&&!hasQR&&!(i===0&&(v.heading||v.caption||p.author))&&!(v.layers||[]).some(t=>String(t.layerText||'').trim()))add('Caution',`${label}: no visible content detected; may be intentional.`);for(let j=0;j<n;j++){let t=v.photoSettings?.[j]||defaults(j,n,i);photo(v.images[j],t,`${label}, photo ${j+1}`);if(edge(t.x,t.y,t.w,t.h))add('Caution',`${label}, photo ${j+1}: frame near trim/fold edge; may be intentional bleed.`);}if(validSpread&&!seen.has(v.spread.id)){seen.add(v.spread.id);photo(v.spread.src,{...v.spread,fit:'cover'},`${label}: facing spread`,true);add('Info',`${label}: spread crosses fold; inspect important details.`);}else if(v.spread&&!validSpread)add('Warning',`${label}: incomplete facing spread.`);for(let t of v.layers||[]){if(t.x-t.width/2<m/W*100||t.x+t.width/2>100-m/W*100||t.y<m/H*100||t.y>100-m/H*100)add('Caution',`${label}: requested text position near safe edge; automatic fitting may adjust it.`);}});await Promise.all(jobs);out.replaceChildren();let head=el('p','',`${summary.count} zine pages · ${summary.sides} printed sides · ${summary.sheets} physical sheets (${size==='mini'?'single-sided':'duplex'})${summary.copies===2?' · two copies per sheet set':''}`);out.append(head,el('p','',`${rows.filter(r=>r.level==='Warning').length} warnings · ${rows.filter(r=>r.level==='Caution').length} cautions`));for(let r of rows.sort((a,b)=>['Warning','Caution','Info','OK'].indexOf(a.level)-['Warning','Caution','Info','OK'].indexOf(b.level))){let line=el('p','',`${r.level}: ${r.msg}`);line.style.margin='6px 0';out.append(line);}out.append(el('p','muted','Advisory estimates only. DPI uses embedded image pixels and intended frame dimensions; printer scaling, caption clipping, text height and physical print quality require a proof. Rerun after edits.'));}catch(e){out.replaceChildren(el('p','','Unable to complete preflight: '+e.message));}finally{btn.disabled=false;}}
+$('runPreflight').onclick=()=>{$('preflightDialog').showModal();runPreflight();};$('refreshPreflight').onclick=runPreflight;$('closePreflight').onclick=()=>$('preflightDialog').close();
+function exportCRC(bytes){let c=~0;for(const b of bytes){c^=b;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}return (~c)>>>0;}
+function exportZIP(files){let parts=[],central=[],offset=0,total=0;for(const f of files){let name=new TextEncoder().encode(f.name),data=f.data,crc=exportCRC(data),h=new Uint8Array(30+name.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,0x800,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,name.length,true);h.set(name,30);let c=new Uint8Array(46+name.length),d=new DataView(c.buffer);d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint16(8,0x800,true);d.setUint32(16,crc,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,name.length,true);d.setUint32(42,offset,true);c.set(name,46);parts.push(h,data);central.push(c);offset+=h.length+data.length;total+=c.length;}let end=new Uint8Array(22),v=new DataView(end.buffer);v.setUint32(0,0x06054b50,true);v.setUint16(8,files.length,true);v.setUint16(10,files.length,true);v.setUint32(12,total,true);v.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/zip'});}
+function exportDensity(data,dpi,png){if(png){let chunk=new Uint8Array(21),v=new DataView(chunk.buffer);v.setUint32(0,9);chunk.set([112,72,89,115],4);v.setUint32(8,Math.round(dpi/.0254));v.setUint32(12,Math.round(dpi/.0254));chunk[16]=1;v.setUint32(17,exportCRC(chunk.subarray(4,17)));let parts=[data.subarray(0,8),chunk],i=8;while(i+12<=data.length){let n=new DataView(data.buffer,data.byteOffset+i,4).getUint32(0)+12;if(n>data.length-i)throw Error('Invalid PNG');if(String.fromCharCode(...data.subarray(i+4,i+8))!=='pHYs')parts.push(data.subarray(i,i+n));i+=n;}return concatExport(parts);}let app=new Uint8Array([255,224,0,16,74,70,73,70,0,1,1,1,dpi>>8,dpi&255,dpi>>8,dpi&255,0,0]);if(data[2]===255&&data[3]===224&&String.fromCharCode(...data.subarray(6,11))==='JFIF\0'){data=data.slice();data.set(app.subarray(11,16),13-2);return data;}return concatExport([data.subarray(0,2),app,data.subarray(2)]);}
+function concatExport(parts){let out=new Uint8Array(parts.reduce((a,b)=>a+b.length,0)),i=0;for(let p of parts){out.set(p,i);i+=p.length}return out;}
+function exportClone(node){let copy=node.cloneNode(false);if(node.nodeType!==1)return copy;let cs=getComputedStyle(node);for(let key of cs){if(!key.startsWith('--'))copy.style.setProperty(key,cs.getPropertyValue(key));}copy.removeAttribute('id');for(let child of node.childNodes){if(child.nodeType===1&&child.matches('.resize-grip,.num,.guide-safe,.guide-print'))continue;if(child.nodeType===1&&child.matches('.guide-overlay')&&!$('imageGuides').checked)continue;copy.append(exportClone(child));}return copy;}
+async function rasterExport(node,w,h,dpi,png,quality){let copy=exportClone(node);Object.assign(copy.style,{margin:'0',boxShadow:'none',outline:'none',transform:'none',position:'relative',left:'0',top:'0',width:w*96+'px',height:h*96+'px',flex:'none'});copy.setAttribute('xmlns','http://www.w3.org/1999/xhtml');let markup=new XMLSerializer().serializeToString(copy),W=Math.round(w*dpi),H=Math.round(h*dpi);if(W*H>42000000)throw Error('Output exceeds the 42 megapixel safety limit. Choose a lower DPI.');let svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${w*96} ${h*96}"><foreignObject width="100%" height="100%">${markup}</foreignObject></svg>`;let im=new Image();im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await im.decode();let canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;try{let ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);ctx.drawImage(im,0,0,W,H);let blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('Image encoding failed')),png?'image/png':'image/jpeg',quality));return exportDensity(new Uint8Array(await blob.arrayBuffer()),dpi,png);}finally{canvas.width=canvas.height=1;}}
+async function runImageExport(){let btn=$('startImageExport'),status=$('imageExportStatus'),old=$('mode').value,oldPrinting=printing;btn.disabled=true;$('closeImageExport').disabled=true;try{let scope=$('imageScope').value,dpi=Number($('imageDpi').value),png=$('imageType').value==='png',quality=Number($('imageQuality').value)/100,[w,h]=sizes[p.size],book=scope==='sheets';printing=true;$('mode').value=book?'booklet':'export';render();let root=$('preview');await Promise.all([...root.querySelectorAll('img')].map(im=>im.decode()));if(document.fonts)await document.fonts.ready;fitAllText(root);let nodes=book?[...root.querySelectorAll(':scope > .sheet')]:[...root.querySelectorAll(':scope > .page')];if(scope==='current')nodes=nodes.filter(n=>Number(n.dataset.pageIndex)===index);if(book){w*=p.size==='mini'?4:2;h*= ['mini','quarter'].includes(p.size)?2:1;}let files=[];for(let i=0;i<nodes.length;i++){status.textContent=`Rendering ${i+1} of ${nodes.length}…`;await new Promise(r=>setTimeout(r,20));let data=await rasterExport(nodes[i],w,h,dpi,png,quality);files.push({name:`${filename()}-${book?'side':'page'}-${String(scope==='current'?index+1:i+1).padStart(2,'0')}.${png?'png':'jpg'}`,data});}if(!files.length)throw Error('No pages available');let blob=files.length===1?new Blob([files[0].data],{type:png?'image/png':'image/jpeg'}):exportZIP(files);let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=files.length===1?files[0].name:filename()+'-'+scope+'.zip';a.textContent='Download '+a.download;status.replaceChildren(a);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),120000);}catch(e){status.textContent='Export failed: '+e.message+'. Try Chrome or Edge, or a lower DPI.';}finally{printing=oldPrinting;$('mode').value=old;render();btn.disabled=false;$('closeImageExport').disabled=false;}}
+$('openImageExport').onclick=()=>{$('imageExportStatus').textContent='';$('imageExportDialog').showModal()};$('closeImageExport').onclick=()=>$('imageExportDialog').close();$('startImageExport').onclick=runImageExport;$('imageExportDialog').addEventListener('cancel',e=>{if($('startImageExport').disabled)e.preventDefault()});
+
+function buildRasterPDF(images,w,h,title,author){
+ const enc=new TextEncoder(),parts=[],offsets=[0];let pos=0;
+ const add=x=>{let b=typeof x==='string'?enc.encode(x):x;parts.push(b);pos+=b.length;};
+ const obj=(id,body)=>{offsets[id]=pos;add(id+' 0 obj\n');for(let b of body)add(b);add('\nendobj\n');};
+ const hex=s=>' <FEFF'+Array.from({length:String(s||'').length},(_,i)=>String(s||'').charCodeAt(i).toString(16).padStart(4,'0')).join('')+'>';
+ const W=(w*72).toFixed(5),H=(h*72).toFixed(5),n=images.length,info=3+n*3;
+ add('%PDF-1.4\n');add(new Uint8Array([37,226,227,207,211,10]));
+ obj(1,['<< /Type /Catalog /Pages 2 0 R >>']);
+ obj(2,[`<< /Type /Pages /Count ${n} /Kids [${images.map((_,i)=>(3+i*3)+' 0 R').join(' ')}] >>`]);
+ images.forEach((im,i)=>{let id=3+i*3,content=`q\n${W} 0 0 ${H} 0 0 cm\n/Im0 Do\nQ\n`;
+ obj(id,[`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /XObject << /Im0 ${id+1} 0 R >> >> /Contents ${id+2} 0 R >>`]);
+ obj(id+1,[`<< /Type /XObject /Subtype /Image /Width ${im.width} /Height ${im.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${im.data.length} >>\nstream\n`,im.data,'\nendstream']);
+ obj(id+2,[`<< /Length ${enc.encode(content).length} >>\nstream\n`,content,'endstream']);});
+ obj(info,[`<< /Title${hex(title)} /Author${hex(author)} /Creator (0xAperture Zine Studio) >>`]);
+ let xref=pos;add(`xref\n0 ${info+1}\n0000000000 65535 f \n`);for(let i=1;i<=info;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add(`trailer\n<< /Size ${info+1} /Root 1 0 R /Info ${info} 0 R >>\nstartxref\n${xref}\n%%EOF\n`);return new Blob(parts,{type:'application/pdf'});
+}
+async function runPDFExport(){let btn=$('startPDFExport'),status=$('pdfExportStatus'),old=$('mode').value,oldPrinting=printing,oldGuides=$('imageGuides').checked,oldMarks=$('printMarks').checked;btn.disabled=true;$('closePDFExport').disabled=true;try{let book=$('pdfEdition').value==='print',dpi=Number($('pdfDpi').value),quality=Number($('pdfQuality').value),[w,h]=sizes[p.size];$('imageGuides').checked=book&&$('pdfGuides').checked;$('printMarks').checked=$('imageGuides').checked;printing=true;$('mode').value=book?'booklet':'export';render();let root=$('preview');await Promise.all([...root.querySelectorAll('img')].map(im=>im.decode()));if(document.fonts)await document.fonts.ready;fitAllText(root);let nodes=[...root.querySelectorAll(book?':scope > .sheet':':scope > .page')];if(book){w*=p.size==='mini'?4:2;h*=['mini','quarter'].includes(p.size)?2:1;}if(!nodes.length)throw Error('No pages available');let images=[];for(let i=0;i<nodes.length;i++){status.textContent=`Rendering PDF page ${i+1} of ${nodes.length}…`;await new Promise(r=>setTimeout(r,20));let data=await rasterExport(nodes[i],w,h,dpi,false,quality);images.push({data,width:Math.round(w*dpi),height:Math.round(h*dpi)});}let blob=buildRasterPDF(images,w,h,p.title,p.author),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename()+'-'+(book?'print':'reader')+'.pdf';a.textContent='Download '+a.download;status.replaceChildren(a);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),120000);}catch(e){status.textContent='PDF export failed: '+e.message+'. Try a lower DPI or Chrome/Edge.';}finally{$('imageGuides').checked=oldGuides;$('printMarks').checked=oldMarks;printing=oldPrinting;$('mode').value=old;render();btn.disabled=false;$('closePDFExport').disabled=false;}}
+$('openPDFExport').onclick=()=>{$('pdfExportStatus').textContent='';$('pdfExportDialog').showModal()};$('closePDFExport').onclick=()=>$('pdfExportDialog').close();$('startPDFExport').onclick=runPDFExport;$('pdfExportDialog').addEventListener('cancel',e=>{if($('startPDFExport').disabled)e.preventDefault()});
+</script></body></html>

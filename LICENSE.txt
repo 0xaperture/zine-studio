@@ -1,0 +1,8 @@
+Zine Studio by 0xAperture — Proposed proprietary usage terms
+Copyright © 2026 Sonny Ayran / 0xAperture. All rights reserved.
+
+Subject to applicable law, users may access and use the hosted Zine Studio application to create, edit, print, and export their own zines. No permission is granted to redistribute, resell, or rebrand the application itself or its original branding without the owner's authorization. This notice does not restrict rights granted by law or by third-party component licenses.
+
+Users retain whatever rights they already have in their own content. They are responsible for obtaining permission to use content they import or share. Third-party components remain subject to their respective licenses; see THIRD_PARTY_NOTICES.txt.
+
+These proposed terms require review and approval by the owner before public publication. They do not constitute an open-source license.
